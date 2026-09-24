@@ -1,6 +1,7 @@
 import { setRequestLocale } from 'next-intl/server';
 import { useTranslations, useLocale, useMessages } from 'next-intl';
 import type { Metadata } from 'next';
+import { buildAlternates } from '@/lib/seo';
 
 export async function generateMetadata({
   params,
@@ -8,24 +9,8 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const baseUrl = 'https://geomilevpark.com';
-  const zhUrl = `${baseUrl}/zh/terms-of-service`;
-  const enUrl = `${baseUrl}/en/terms-of-service`;
-  const elUrl = `${baseUrl}/el/terms-of-service`;
-  const trUrl = `${baseUrl}/tr/terms-of-service`;
-  const selfUrl = `${baseUrl}/${locale}/terms-of-service`;
-
   return {
-    alternates: {
-      canonical: selfUrl,
-      languages: {
-        'zh': zhUrl,
-        'en': enUrl,
-        'el': elUrl,
-        'tr': trUrl,
-        'x-default': enUrl,
-      },
-    },
+    alternates: buildAlternates(locale, 'terms-of-service'),
   };
 }
 

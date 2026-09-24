@@ -1,6 +1,7 @@
 import { setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
 import CookieSettingsClient from './CookieSettingsClient';
+import { buildAlternates } from '@/lib/seo';
 
 export async function generateMetadata({
   params,
@@ -8,24 +9,8 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const baseUrl = 'https://geomilevpark.com';
-  const zhUrl = `${baseUrl}/zh/cookie-settings`;
-  const enUrl = `${baseUrl}/en/cookie-settings`;
-  const elUrl = `${baseUrl}/el/cookie-settings`;
-  const trUrl = `${baseUrl}/tr/cookie-settings`;
-  const selfUrl = `${baseUrl}/${locale}/cookie-settings`;
-
   return {
-    alternates: {
-      canonical: selfUrl,
-      languages: {
-        'zh': zhUrl,
-        'en': enUrl,
-        'el': elUrl,
-        'tr': trUrl,
-        'x-default': enUrl,
-      },
-    },
+    alternates: buildAlternates(locale, 'cookie-settings'),
   };
 }
 

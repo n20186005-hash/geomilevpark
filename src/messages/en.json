@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Geo Milev Park, Sofia: Ultimate Visitor Guide, History & Transport",
-    "description": "The complete visitor guide to Geo Milev Park (Парк Гео Милев) in Sofia. Get accurate airport & downtown public transport and driving directions, opening hours, children's playgrounds, and nearby hotel recommendations."
+    "title": "Geo Milev Park Sofia – Events, Playgrounds, Dog Park & Visitor Guide",
+    "description": "Free 24/7 city park in Sofia. Children's playgrounds, a fenced dog area, outdoor gym, Park Cafe and community events in the Geo Milev district. How to get there by metro and bus, plus FAQs."
   },
   "header": {
     "home": "Home",
@@ -14,7 +14,7 @@
     "title": "Geo Milev Park",
     "subtitle": "City Park · Sofia, Bulgaria",
     "rating": "4.5",
-    "reviewCount": "11,096 reviews",
+    "reviewCount": "11,349 reviews",
     "type": "Park",
     "openMaps": "View on Google Maps",
     "mapsLink": "https://maps.app.goo.gl/4jdXFm3mLhMhdhhw9"
@@ -66,6 +66,16 @@
       }
     ]
   },
+  "events": {
+    "title": "Events & Activities in the Park",
+    "subtitle": "The park is a year-round community hub — here's what you can find",
+    "items": [
+      { "title": "Open-air workouts & calisthenics", "text": "Every morning and evening locals gather for free outdoor exercise — jogging, grass yoga and workouts at the street Outdoor Gym." },
+      { "title": "Children's activities & family events", "text": "On weekends and holidays the playgrounds come alive with animations, games and family strolls — a favorite spot for parents in the neighborhood." },
+      { "title": "Neighborhood initiatives & markets", "text": "Occasionally the area hosts district gatherings, charity initiatives and small open-air markets of local produce around the park and the café." },
+      { "title": "Seasonal happenings", "text": "Spring blooms and autumn walks attract photographers and nature lovers. Follow Sofia Municipality announcements for the official calendar." }
+    ]
+  },
   "faq": {
     "title": "Frequently Asked Questions",
     "items": [
@@ -92,6 +102,30 @@
       {
         "question": "Why is the park named \"Geo Milev\"?",
         "answer": "The park — and the residential district it sits in — are named after Geo Milev (1895–1925), the renowned Bulgarian avant-garde poet, writer and translator, honouring his outstanding historical and cultural contribution to modern Bulgarian literature, especially Expressionism."
+      },
+      {
+        "question": "What events and activities take place in Geo Milev Park?",
+        "answer": "The park is a lively community hub in the Geo Milev district. On weekends and holidays locals gather for open-air workouts (calisthenics), children's activities, dog walks and neighborhood initiatives. For a specific schedule, follow announcements from Sofia Municipality and the Geo Milev district administration."
+      },
+      {
+        "question": "Is there a dog park area in the park?",
+        "answer": "Yes. The park has a fenced dog exercise area where pets can run on a leash and socialize with other dogs. The park is generally pet-friendly throughout."
+      },
+      {
+        "question": "Are there children's playgrounds in Geo Milev Park?",
+        "answer": "Yes. There are several children's playgrounds designed for different age groups, with swings and safe climbing frames. They are a favorite spot for local families, especially in the morning and early afternoon."
+      },
+      {
+        "question": "How do I get to Geo Milev Park by public transport?",
+        "answer": "The easiest way is the metro to Joliot-Curie or G.M.Dimitrov station (Lines 1 and 4), then walk or take bus 280 / 84 into the Geo Milev district. From the city center (Serdika station) the trip takes about 15–20 minutes."
+      },
+      {
+        "question": "Which district of Sofia is the park in?",
+        "answer": "Geo Milev Park is located in the Geo Milev residential district in eastern Sofia, part of Sofia Municipality. The area borders the Slatina and Poduyane districts and is easily reached by metro and bus."
+      },
+      {
+        "question": "Is there an amusement park or funfair (lunapark) in the park?",
+        "answer": "No. Geo Milev Park is a calm urban green park with tree-lined alleys, children's playgrounds and an open-air gym — it is not a commercial amusement park or funfair with rides and carousels."
       }
     ]
   },
@@ -106,7 +140,7 @@
     "city": "City",
     "cityValue": "Sofia",
     "googleRating": "Google Rating",
-    "googleRatingValue": "4.5 (11,096)",
+    "googleRatingValue": "4.5 (11,349)",
     "address": "Address",
     "addressValue": "zh.k. Geo Milev, 1111 Sofia, Bulgaria",
     "telephone": "Contact Phone",
@@ -272,6 +306,7 @@
       { "id": "info", "label": "Park Profile" },
       { "id": "transport", "label": "Airport & City Transport" },
       { "id": "highlights", "label": "Highlights & Facilities" },
+      { "id": "events", "label": "Events & Activities" },
       { "id": "faq", "label": "FAQ" }
     ]
   },
