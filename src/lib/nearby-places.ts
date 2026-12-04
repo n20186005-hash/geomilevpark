@@ -1428,5 +1428,281 @@ export const places: Place[] = [
         ]
       }
     }
+  },
+  {
+    "slug": "national-museum-of-natural-history",
+    "address": "бул. „Цар Освободител“ 1, 1000",
+    "source": "https://nmnhs.com/visit-us-en.html",
+    "image": {
+      "path": "/nearby/national-museum-of-natural-history.jpg",
+      "credit": "НПМ–БАН",
+      "source": "https://nmnhs.com/visit-us-en.html"
+    },
+    "copy": {
+      "zh": {
+        "name": "保加利亚国家自然历史博物馆",
+        "kind": "自然历史博物馆",
+        "tagline": "沿着矿物、鸟类与化石展柜走一圈",
+        "intro": "从入口的矿物展开始，再上楼看鸟类和古生物。带孩子时可以每层挑一个问题，到展柜前一起找答案。",
+        "operator": "博物馆隶属保加利亚科学院，馆方负责展览、导览和科学收藏。",
+        "history": "博物馆于 1889 年由费迪南德创建，早期馆藏来自他的自然史收藏。",
+        "design": "展览沿楼层展开。矿物、动物和植物各有专门展厅，适合按主题选择路线。",
+        "observation": "在鸟类厅比较两种鸟的喙和脚。到古生物展厅再找一件能看清纹理的化石。",
+        "culture": "先猜一猜鸟喙有什么用途，再读标签，看看形态和栖息环境如何联系。",
+        "hours": "展厅一般每天 10:00–18:00，17:30 停止入场。12 月 24 日和 31 日 10:00–13:00。元旦、3 月 3 日、东正教复活节和 12 月 25 日闭馆。",
+        "price": "成人 6.50 欧元，学生及退休人士 3.50 欧元，3–6 岁儿童 2.50 欧元。两位家长带两名未满 18 岁的孩子，家庭票 16 欧元。",
+        "transport": "从鹰桥朝索菲亚大学和市中心走，沿沙皇解放者大道到 1 号的博物馆门口。",
+        "tips": "时间偏紧时专注两个主题，留出读标签和上下楼的时间。",
+        "rules": "英文讲解需先致电博物馆预约。节日前一天出发时注意缩短的开放时段。",
+        "photo": "在鸟类展厅从展柜侧面取景，避开玻璃上的灯光反射。",
+        "stay": "住索菲亚大学或市中心一带，适合把这座博物馆和鹰桥串成半日步行。",
+        "duration": "1–2 小时",
+        "route": [
+          "先看入口附近的矿物展",
+          "上楼挑一组鸟类展柜比较",
+          "留出最后一段时间给古生物或哺乳动物展"
+        ],
+        "faq": [
+          [
+            "周一能参观吗？",
+            "常设展周一也开放，馆方列明的节假日除外。"
+          ],
+          [
+            "带两名孩子怎么买票？",
+            "两位家长带两名未满 18 岁的孩子可买 16 欧元家庭票。"
+          ],
+          [
+            "英文讲解怎么买？",
+            "先打电话向馆方预约。官网列出的英文讲解费为 26.50 欧元。"
+          ],
+          [
+            "只留一小时该看什么？",
+            "入口看矿物，上楼选鸟类或古生物其一，最后沿原路回到出口。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "National Museum of Natural History",
+        "kind": "Natural history museum",
+        "tagline": "From mineral specimens to birds and fossils",
+        "intro": "Start with the minerals, then go upstairs for birds and fossils. With children, try choosing one question per floor and finding clues in the cases.",
+        "operator": "The Bulgarian Academy of Sciences museum maintains the exhibits, tours and research collections.",
+        "history": "Ferdinand founded the museum in 1889. Its early collections came from his natural history holdings.",
+        "design": "The displays cover several floors, with separate rooms for minerals, animals and plants. Choose a route by subject.",
+        "observation": "In the bird room, compare the beaks and feet of two species. In palaeontology, look for a fossil with a visible surface pattern.",
+        "culture": "Make a guess about the use of a bird’s bill before reading the label and relating its shape to its habitat.",
+        "hours": "Exhibitions generally daily 10:00–18:00, last admission 17:30. December 24 and 31: 10:00–13:00. Closed January 1, March 3, Orthodox Easter and December 25.",
+        "price": "Adults €6.50, students and pensioners €3.50, ages 3–6 €2.50. Family ticket for parents with two children under 18: €16.",
+        "transport": "From Eagles’ Bridge, walk towards Sofia University and the centre, then follow Tsar Osvoboditel Boulevard to the museum entrance at number 1.",
+        "tips": "With limited time, choose two subjects and allow for stairs and reading labels.",
+        "rules": "Call ahead for an English-language tour. Check the shorter hours if visiting on December 24 or 31.",
+        "photo": "Shoot at an angle from the side of the bird cases to reduce reflected light.",
+        "stay": "Stay near Sofia University or in central Sofia to combine the museum and Eagles’ Bridge on a half-day walk.",
+        "duration": "1–2 hours",
+        "route": [
+          "Start with the mineral displays",
+          "Go upstairs and compare a pair of bird specimens",
+          "Finish in palaeontology or the mammal rooms"
+        ],
+        "faq": [
+          [
+            "Can I visit on Monday?",
+            "Yes, the exhibitions open on Mondays except the holidays listed by the museum."
+          ],
+          [
+            "What should I buy for two adults and two children?",
+            "Parents with two children under 18 can buy a €16 family ticket."
+          ],
+          [
+            "How do I book in English?",
+            "Call the museum in advance. Its English-language tour is listed at €26.50."
+          ],
+          [
+            "What can I see in an hour?",
+            "Start with minerals, choose either birds or fossils upstairs, and leave time to return to the exit."
+          ]
+        ]
+      },
+      "bg": {
+        "name": "Национален природонаучен музей",
+        "kind": "Природонаучен музей",
+        "tagline": "От минералите до птиците и вкаменелостите",
+        "intro": "Започнете с минералите, после се качете при птиците и вкаменелостите. С деца изберете по един въпрос на етаж и потърсете отговор във витрините.",
+        "operator": "Музеят към Българската академия на науките отговаря за експозициите, беседите и научните колекции.",
+        "history": "Фердинанд основава музея през 1889 г. Първите му сбирки произхождат от личната му природонаучна колекция.",
+        "design": "Експозицията заема няколко етажа с отделни зали за минерали, животни и растения. Изберете маршрут по тема.",
+        "observation": "В залата за птици сравнете клюновете и краката на два вида. В палеонтологията потърсете вкаменелост с отчетлива повърхност.",
+        "culture": "Познайте за какво служи даден клюн, после прочетете надписа и свържете формата му със средата на птицата.",
+        "hours": "Експозициите обичайно са отворени всеки ден 10:00–18:00 ч., последен вход 17:30 ч. На 24 и 31 декември: 10:00–13:00 ч. Затворено на 1 януари, 3 март, православния Великден и 25 декември.",
+        "price": "Възрастни 6,50 €, учащи и пенсионери 3,50 €, деца на 3–6 г. 2,50 €. Семеен билет за родители с две деца под 18 г.: 16 €.",
+        "transport": "От Орлов мост минете към Софийския университет и центъра, после по бул. „Цар Освободител“ до входа на номер 1.",
+        "tips": "Ако времето е малко, изберете две теми и предвидете време за стълбите и надписите.",
+        "rules": "За беседа на английски се обадете предварително. На 24 и 31 декември съобразете посещението с по-краткото работно време.",
+        "photo": "Снимайте витрините за птици под ъгъл, за да намалите отраженията.",
+        "stay": "Около Софийския университет или центъра можете да съчетаете музея и Орлов мост за половин ден.",
+        "duration": "Един до два часа",
+        "route": [
+          "Започнете с минералите",
+          "Качете се и сравнете два експоната в залата за птици",
+          "Завършете в палеонтологията или залите за бозайници"
+        ],
+        "faq": [
+          [
+            "Може ли посещение в понеделник?",
+            "Да, освен на посочените от музея празнични дни."
+          ],
+          [
+            "Какъв билет да вземат родители с две деца?",
+            "Родители с две деца под 18 г. могат да купят семеен билет за 16 €."
+          ],
+          [
+            "Как да запиша беседа на английски?",
+            "Обадете се предварително. Обявената цена е 26,50 €."
+          ],
+          [
+            "Какво да видя за час?",
+            "Започнете с минералите, изберете птиците или вкаменелостите и оставете време за връщане до изхода."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "museum-of-sport",
+    "address": "бул. „Евлоги и Христо Георгиеви“ 38, Национален стадион „Васил Левски“",
+    "source": "https://www.nsb.bg/bg/mesmerize/%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D0%BD%D0%B0-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0-2/",
+    "image": {
+      "path": "/nearby/museum-of-sport.jpg",
+      "credit": "Национална спортна база",
+      "source": "https://www.nsb.bg/bg/mesmerize/%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D0%BD%D0%B0-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0-2/"
+    },
+    "copy": {
+      "zh": {
+        "name": "索菲亚体育博物馆",
+        "kind": "体育历史博物馆",
+        "tagline": "从鹰桥走进国家体育场里的奖牌与运动史展厅",
+        "intro": "经过阿丽亚娜湖往体育场走，在馆内留半小时读奖牌、照片和器材的故事。",
+        "operator": "博物馆是保加利亚 National Sport Base 的分支，展厅设在瓦西尔·列夫斯基国家体育场内。",
+        "history": "博物馆创建于 1956 年，首个展览于 1962 年在体育宫开幕。",
+        "design": "馆藏陈列在体育场内专设的展厅。按展柜看，照片和小件器材能帮助理解奖章背后的项目。",
+        "observation": "找一件奥运奖牌，读清获奖人、项目和年份，再找同一运动的其他展品。",
+        "culture": "把比赛成绩与运动员照片对照起来看，几件展品就能串出一段保加利亚体育史。",
+        "hours": "馆方公布工作日 10:00–12:00、14:00–17:00，周末休息。",
+        "price": "博物馆单独售票，团队优惠及当日票价以运营方页面和售票处为准。",
+        "transport": "从鹰桥沿阿丽亚娜湖往国家体育场走，导航选体育博物馆和埃夫洛吉与赫里斯托·格奥尔基耶维大道 38 号，到体育场后按馆方标识进展厅。",
+        "tips": "安排在工作日上午或下午，中午留给湖边散步。",
+        "rules": "参观展厅与赛事入场分开安排。比赛日出发前查看体育场的现场通行指引。",
+        "photo": "按馆方拍照规则，从展柜侧边找角度，避开玻璃反光并给其他游客留出空间。",
+        "stay": "住索菲亚大学或国家体育场站附近，方便串联鹰桥、湖岸和博物馆。",
+        "duration": "30–45 分钟",
+        "route": [
+          "从鹰桥走湖边到国家体育场",
+          "在展厅先找奥运奖牌",
+          "再看一组器材与档案照片，回到公园步道"
+        ],
+        "faq": [
+          [
+            "中午 13:00 能进去吗？",
+            "馆方在 12:00–14:00 休息，可以先逛阿丽亚娜湖。"
+          ],
+          [
+            "博物馆在体育场外吗？",
+            "展厅设在国家体育场内。抵达 38 号后走博物馆指引的路线。"
+          ],
+          [
+            "半小时优先看什么？",
+            "先找奖牌展柜，再选一组与同一项目相关的照片或器材。"
+          ],
+          [
+            "周末怎么安排？",
+            "博物馆周末休息。鹰桥和湖岸适合照常安排，博物馆另选工作日。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Sofia Museum of Sport",
+        "kind": "Sports history museum",
+        "tagline": "Medals and sporting history inside Vasil Levski National Stadium",
+        "intro": "Walk past Lake Ariana towards the stadium and spend half an hour with the medals, photographs and equipment inside.",
+        "operator": "The museum is a branch of Bulgaria’s National Sport Base. Its hall is inside Vasil Levski National Stadium.",
+        "history": "The museum was established in 1956. Its first exhibition opened at the Sports Palace in 1962.",
+        "design": "The collection is housed in a dedicated hall within the stadium. Look for how photographs and equipment give context to the medals in the cases.",
+        "observation": "Find an Olympic medal and note the athlete, event and year, then look for another object related to the same sport.",
+        "culture": "Compare records of sporting results with portraits to put individual achievements into the history of Bulgarian sport.",
+        "hours": "The operator lists weekdays 10:00–12:00 and 14:00–17:00. Closed on weekends.",
+        "price": "The museum has separate admission. See the operator or ticket desk for current prices and group concessions.",
+        "transport": "From Eagles’ Bridge, follow Lake Ariana to the stadium. Set your destination to the Museum of Sport at 38 Evlogi and Hristo Georgievi Boulevard, then follow museum signs to the hall.",
+        "tips": "Choose a weekday morning or afternoon and use the midday break for a walk around the lake.",
+        "rules": "Plan the museum separately from event entry. On match days, follow the stadium’s access directions.",
+        "photo": "Follow the museum’s photography rules and shoot at an angle to reduce reflections without blocking the aisle.",
+        "stay": "Stay near Sofia University or the stadium metro stop for an easy walk between the bridge, lake and museum.",
+        "duration": "30–45 minutes",
+        "route": [
+          "Walk from Eagles’ Bridge past the lake to the stadium",
+          "Find the Olympic medals first",
+          "Compare a display of equipment and photographs, then return to the park paths"
+        ],
+        "faq": [
+          [
+            "Can I go in at 13:00?",
+            "The museum lists a break from 12:00 to 14:00. Use that time to walk around Lake Ariana."
+          ],
+          [
+            "Is the museum outside the stadium?",
+            "The hall is inside the national stadium. At number 38, follow the museum signs."
+          ],
+          [
+            "What should I see with half an hour?",
+            "Start with the medals, then look for a photograph or piece of equipment from the same sport."
+          ],
+          [
+            "What about weekends?",
+            "The museum is closed on weekends. Walk the bridge and lakeside then, and save the museum for a weekday."
+          ]
+        ]
+      },
+      "bg": {
+        "name": "Музей на спорта в София",
+        "kind": "Музей на спортната история",
+        "tagline": "Медали и спортна история в Националния стадион „Васил Левски“",
+        "intro": "Минете край езерото „Ариана“ към стадиона и отделете половин час за медалите, снимките и уредите в експозицията.",
+        "operator": "Музеят е филиал на Национална спортна база. Залата е в Националния стадион „Васил Левски“.",
+        "history": "Музеят е създаден през 1956 г. Първата експозиция отваря в Спортната палата през 1962 г.",
+        "design": "Колекцията е разположена в специална зала в стадиона. Снимките и уредите дават контекст на медалите във витрините.",
+        "observation": "Намерете олимпийски медал, отбележете спортиста, дисциплината и годината, после потърсете друг предмет от същия спорт.",
+        "culture": "Съпоставете резултатите със снимки на спортистите, за да свържете личните постижения с историята на българския спорт.",
+        "hours": "Операторът посочва делнични дни 10:00–12:00 и 14:00–17:00 ч. Събота и неделя са почивни.",
+        "price": "Входът за музея се заплаща отделно. За актуална цена и групови намаления вижте информацията на оператора или на касата.",
+        "transport": "От Орлов мост минете край „Ариана“ до стадиона. Задайте „Музей на спорта“, бул. „Евлоги и Христо Георгиеви“ 38, и следвайте обозначенията за залата.",
+        "tips": "Изберете делнична сутрин или следобед, а обедната пауза оставете за езерото.",
+        "rules": "Планирайте музея отделно от входа за спортни събития. В ден на мач следвайте указанията за достъп на стадиона.",
+        "photo": "Спазвайте правилата за снимане. Снимайте под ъгъл, за да избегнете отблясъците, и оставете проход.",
+        "stay": "Около Софийския университет или метростанцията при стадиона лесно ще съчетаете моста, езерото и музея.",
+        "duration": "30–45 минути",
+        "route": [
+          "От Орлов мост минете край езерото до стадиона",
+          "Започнете с олимпийските медали",
+          "Разгледайте уредите и снимките, после се върнете към алеите"
+        ],
+        "faq": [
+          [
+            "Мога ли да вляза в 13:00 ч.?",
+            "Музеят обявява почивка от 12:00 до 14:00 ч. Използвайте това време за разходка край „Ариана“."
+          ],
+          [
+            "Извън стадиона ли е музеят?",
+            "Залата е вътре в Националния стадион. На номер 38 следвайте указателите за музея."
+          ],
+          [
+            "Какво да видя за половин час?",
+            "Започнете с медалите и потърсете снимка или уред от същия спорт."
+          ],
+          [
+            "Работи ли през почивните дни?",
+            "В събота и неделя е затворено. Разгледайте моста и езерото тогава, а музея оставете за делничен ден."
+          ]
+        ]
+      }
+    }
   }
 ];
