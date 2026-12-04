@@ -1,3 +1,4 @@
+import { visitPlans } from '@/lib/nearby-visit-plans';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Image from 'next/image';
@@ -59,16 +60,22 @@ export default async function PlacePage({ params }: Props) {
   const { rating } = place;
   const numberFormat = new Intl.NumberFormat(locale);
   const ratingText = rating ? `${numberFormat.format(rating.value)}/5 (${numberFormat.format(rating.count)})` : undefined;
+  const visit = visitPlans[slug];
+  const localVisit = visit?.[locale];
+  const next = places.find((item) => item.slug === visit?.next);
   const facts = [
     [labels.kind, copy.kind],
     [labels.destination, labels.city],
     [labels.address, place.address],
+    ...(localVisit ? [[labels.entrance, localVisit.entrance]] : []),
+    [labels.management, copy.operator],
     [labels.duration, copy.duration],
     [labels.hours, copy.hours],
     [labels.tickets, copy.price],
   ];
-  const practicalAnswers = [copy.transport, copy.price, copy.duration];
+  const practicalAnswers = [localVisit?.entrance ?? copy.transport, copy.price, copy.duration];
   const questions = [...copy.faq, ...labels.faqQuestions.map((question, i) => [question, practicalAnswers[i]])];
+  if (localVisit) questions.push([labels.planQuestion, localVisit.plan]);
   const url = buildAlternates(locale, nearbyPath(slug)).canonical;
   const structuredData = {
     '@context': 'https://schema.org',
@@ -107,13 +114,21 @@ export default async function PlacePage({ params }: Props) {
             </figure>
           )}
         </header>
+        <Section title={labels.explore}><p>{copy.intro}</p></Section>
+        <Section title={labels.tips}>
+          <p>{copy.tips}</p>
+          {localVisit && (
+            <>
+              <h3 className="mt-4 font-semibold">{labels.quickPlan}</h3>
+              <p className="mt-1">{localVisit.plan}</p>
+            </>
+          )}
+        </Section>
+        <Section title={labels.highlights}><p>{copy.observation}</p></Section>
         <Section title={labels.about(copy.name)}>
           <p className="font-medium">{copy.operator}</p>
           <p className="mt-3">{copy.kind} · {labels.city}</p>
         </Section>
-        <Section title={labels.explore}><p>{copy.intro}</p></Section>
-        <Section title={labels.tips}><p>{copy.tips}</p></Section>
-        <Section title={labels.highlights}><p>{copy.observation}</p></Section>
         <Section title={labels.facts}>
           <table className="w-full table-fixed border-collapse text-left">
             <tbody>
@@ -162,7 +177,11 @@ export default async function PlacePage({ params }: Props) {
             <a href={map} className="underline">{labels.openReviews}</a>
           </Section>
         </div>
-        <Section title={labels.map}><p>{place.address}</p><a href={map} className="underline">{labels.openMap(copy.name)}</a></Section>
+        <Section title={labels.map}>
+          <p lang="bg">{place.address}</p>
+          {localVisit && <p className="mt-2">{localVisit.entrance}</p>}
+          <a href={map} className="mt-2 inline-block underline">{labels.openMap(copy.name)}</a>
+        </Section>
         <Section title={labels.faq}>
           {questions.map(([question, answer]) => (
             <details key={question} className="py-2">
@@ -171,6 +190,12 @@ export default async function PlacePage({ params }: Props) {
             </details>
           ))}
         </Section>
+        {next && (
+          <Section title={labels.onward}>
+            <Link href={`/${locale}${nearbyPath(next.slug)}`} className="font-semibold underline">{next.copy[locale].name}</Link>
+            <p className="mt-2">{next.copy[locale].tagline}</p>
+          </Section>
+        )}
         <Link href={`/${locale}${nearbyPath()}`} className="underline">{labels.next}</Link>
       </main>
       <Footer />
