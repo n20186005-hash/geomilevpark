@@ -56,6 +56,17 @@ export default async function PlacePage({ params }: Props) {
   const copy = place.copy[locale];
   const labels = localCopy(locale);
   const map = placeMap(place);
+  const { rating } = place;
+  const numberFormat = new Intl.NumberFormat(locale);
+  const ratingText = `${numberFormat.format(rating.value)}/5 (${numberFormat.format(rating.count)})`;
+  const facts = [
+    [labels.kind, copy.kind],
+    [labels.destination, labels.city],
+    [labels.address, place.address],
+    [labels.duration, copy.duration],
+    [labels.hours, copy.hours],
+    [labels.tickets, copy.price],
+  ];
   const practicalAnswers = [copy.transport, copy.price, copy.duration];
   const questions = [...copy.faq, ...labels.faqQuestions.map((question, i) => [question, practicalAnswers[i]])];
   const url = buildAlternates(locale, nearbyPath(slug)).canonical;
@@ -81,11 +92,11 @@ export default async function PlacePage({ params }: Props) {
         </nav>
         <header>
           <h1 className="font-display text-4xl sm:text-5xl font-semibold">{copy.name}</h1>
-          <p className="mt-4 text-lg">{copy.intro}</p>
+          <p className="mt-4 text-lg">{copy.tagline}</p>
           <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+            <a href="#visitor-reviews" className="underline">{labels.reviews} · {ratingText}</a>
             <span>{copy.hours}</span>
             <a href={map} className="underline">{labels.openMap(copy.name)}</a>
-            <a href="#visitor-reviews" className="underline">{labels.reviews}</a>
           </div>
           {place.image && (
             <figure className="mt-6">
@@ -98,28 +109,54 @@ export default async function PlacePage({ params }: Props) {
         </header>
         <Section title={labels.about(copy.name)}>
           <p className="font-medium">{copy.operator}</p>
-          <p className="mt-3">{copy.history}</p>
+          <p className="mt-3">{copy.kind} · {labels.city}</p>
         </Section>
+        <Section title={labels.explore}><p>{copy.intro}</p></Section>
         <Section title={labels.tips}><p>{copy.tips}</p></Section>
-        <Section title={labels.design}><p>{copy.design}</p></Section>
+        <Section title={labels.highlights}><p>{copy.observation}</p></Section>
         <Section title={labels.facts}>
-          <dl className="grid gap-3">
-            <div><dt className="font-semibold">{labels.address}</dt><dd>{place.address}</dd></div>
-            <div><dt className="font-semibold">{labels.duration}</dt><dd>{copy.duration}</dd></div>
-            <div><dt className="font-semibold">{labels.hours}</dt><dd>{copy.hours}</dd></div>
-            <div><dt className="font-semibold">{labels.tickets}</dt><dd>{copy.price}</dd></div>
-          </dl>
-          <a href={place.source} className="inline-block mt-4 underline">{labels.source}</a>
+          <table className="w-full table-fixed border-collapse text-left">
+            <tbody>
+              {facts.map(([label, value]) => (
+                <tr key={label} className="border-b last:border-0" style={{ borderColor: 'var(--border-color)' }}>
+                  <th scope="row" className="w-2/5 py-3 pr-3 align-top font-semibold sm:w-1/3">{label}</th>
+                  <td className="py-3 align-top">{value}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </Section>
+        <Section title={labels.hours}>
+          <p>{copy.hours}</p>
+          <a href={place.source} className="inline-block mt-3 underline">{labels.source}</a>
+        </Section>
+        <Section title={labels.tickets}><p>{copy.price}</p></Section>
         <Section title={labels.transport}><p>{copy.transport}</p></Section>
-        <Section title={labels.observation}><p>{copy.observation}</p></Section>
+        <Section title={labels.discover}>
+          <div className="space-y-4">
+            {[[labels.history, copy.history], [labels.design, copy.design], [labels.culture, copy.culture]].map(([title, content]) => (
+              <div key={title}>
+                <h3 className="font-semibold mb-1">{title}</h3>
+                <p>{content}</p>
+              </div>
+            ))}
+          </div>
+        </Section>
         <Section title={labels.route}>
           <ol className="list-decimal pl-6 space-y-2">{copy.route.map((step) => <li key={step}>{step}</li>)}</ol>
         </Section>
+        <Section title={labels.rules}><p>{copy.rules}</p></Section>
         <Section title={labels.photos}><p>{copy.photo}</p></Section>
         <Section title={labels.stay}><p>{copy.stay}</p></Section>
         <div id="visitor-reviews" className="scroll-mt-20">
-          <Section title={labels.reviews}><a href={map} className="underline">{labels.openReviews}</a></Section>
+          <Section title={labels.reviews}>
+            <p className="font-semibold">{ratingText}</p>
+            <p className="my-2 text-sm">
+              {labels.ratingFrom} <a href={rating.source} className="underline">{rating.publisher}</a>
+              {rating.date && <> · <time dateTime={rating.date}>{rating.date}</time></>}
+            </p>
+            <a href={map} className="underline">{labels.openReviews}</a>
+          </Section>
         </div>
         <Section title={labels.map}><p>{place.address}</p><a href={map} className="underline">{labels.openMap(copy.name)}</a></Section>
         <Section title={labels.faq}>

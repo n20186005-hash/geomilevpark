@@ -4,6 +4,10 @@ import { places } from './nearby-places';
 type Translation = {
   name: string;
   intro: string;
+  kind: string;
+  tagline: string;
+  culture: string;
+  rules: string;
   operator: string;
   history: string;
   design: string;
@@ -24,6 +28,7 @@ export type Place = {
   address: string;
   mapQuery?: string;
   source: string;
+  rating: { value: number; count: number; source: string; publisher: string; date?: string };
   image?: { path: string; credit: string; source: string };
   copy: Record<PublishedLocale, Translation>;
 };
@@ -32,6 +37,7 @@ export { places };
 
 export const labels = {
   en: {
+    explore: 'Explore', highlights: 'Highlights', kind: 'Attraction type', destination: 'City and country', city: 'Sofia, Bulgaria', discover: 'History, design and local life', history: 'Historical background', culture: 'Local life and visitor experience', rules: 'Before you go', ratingFrom: 'Google ratings via',
     directory: 'Places to visit near Geo Milev Park', directoryIntro: 'Plan a second stop in Sofia, from a forest walk to hands-on science and museum collections.',
     home: 'Geo Milev Park', about: (name: string) => `About ${name}`, design: 'Architecture and landscape', observation: 'What to look for', facts: 'Visitor information', address: 'Address or entrance',
     duration: 'Suggested time', hours: 'Opening hours', tickets: 'Tickets and fees', transport: 'Getting there', route: 'Suggested route',
@@ -40,6 +46,7 @@ export const labels = {
     faqQuestions: ['Which entrance should I use?', 'What does it cost?', 'How long should I allow?'],
   },
   zh: {
+    explore: '探索景点', highlights: '景区特色', kind: '景点类型', destination: '所在城市与国家', city: '保加利亚索菲亚', discover: '发现魅力', history: '历史背景', culture: '文化与核心体验', rules: '游览须知', ratingFrom: 'Google 评分摘录自',
     directory: '格奥·米列夫公园周边景点', directoryIntro: '从公园出发，在索菲亚安排下一站。森林步道、互动科学馆和博物馆都有各自的游览路线。',
     home: '格奥·米列夫公园', about: (name: string) => `关于${name}`, design: '建筑与景观特色', observation: '现场观察重点', facts: '基础信息', address: '地址或入口',
     duration: '建议停留', hours: '开放时间', tickets: '门票与费用', transport: '交通方式', route: '游览路线',
@@ -48,6 +55,7 @@ export const labels = {
     faqQuestions: ['导航应该定位到哪里？', '参观需要多少钱？', '建议安排多长时间？'],
   },
   bg: {
+    explore: 'Разгледайте мястото', highlights: 'Акценти', kind: 'Вид забележителност', destination: 'Град и държава', city: 'София, България', discover: 'История, облик и местен живот', history: 'Исторически контекст', culture: 'Местен живот и преживяване', rules: 'Преди посещението', ratingFrom: 'Оценки от Google чрез',
     directory: 'Забележителности край парк „Гео Милев“', directoryIntro: 'Планирайте следващата си спирка в София: разходка в гората, интерактивна наука или музейна колекция.',
     home: 'Парк „Гео Милев“', about: (name: string) => `За ${name}`, design: 'Архитектура и пейзаж', observation: 'Какво да разгледате', facts: 'Информация за посещение', address: 'Адрес или вход',
     duration: 'Препоръчително време', hours: 'Работно време', tickets: 'Билети и такси', transport: 'Как да стигнете', route: 'Маршрут за посещение',

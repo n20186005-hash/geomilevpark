@@ -16,7 +16,7 @@ export const places: Place[] = [
         "intro": "Walk between aircraft in the open-air collection, then head indoors for uniforms, flags and objects that put the exhibits in their historical context.",
         "operator": "The National Museum of Military History runs the exhibitions, ticket office and visitor programme at its Cherkovna Street site.",
         "hours": "Wednesday–Sunday 10:00–18:00. Ticket office closes at 17:00.",
-        "price": "Adults €5.11, students €1.02, family ticket €6.14. Children up to age seven enter free.",
+        "price": "Adult €5.11 for the yard and permanent chronological galleries. Outdoor-only admission €2.05, family admission to the yard and permanent chronological galleries €6.14, and children under seven free. Eligible pupils, students, pensioners and disabled visitors pay €1.02 for the permanent exhibition with ID.",
         "transport": "From Geo Milev Park, set your route to the entrance at 92 Cherkovna Street in the direction of Sitnyakovo Boulevard. On Cherkovna Street, use the entrance at number 92 and allow time to move from the outdoor yard to the galleries.",
         "photo": "Stand back along the open-air path to fit an entire aircraft and its wings in the frame. Try one frame from beside the nose of an aircraft, then a side view for the wing profile.",
         "tips": "Some exhibits are outdoors. Bring a layer for the yard and check museum rules before photographing inside. If your group has different interests, pick a type of exhibit each before meeting in the chronological galleries.",
@@ -38,15 +38,27 @@ export const places: Place[] = [
           [
             "What should I see with half an hour?",
             "On a clear day, choose one stretch of the aircraft yard. For historical context, concentrate on a single period indoors."
+          ],
+          [
+            "What does the regular ticket cover?",
+            "It includes the outdoor displays and permanent chronological exhibition. An outdoor-only ticket and separate tickets for the collection halls and temporary exhibitions are available."
+          ],
+          [
+            "When do ticket sales end?",
+            "The ticket desk closes at 17:00 and galleries close at 18:00. Arrive earlier to fit in both the yard and the galleries."
           ]
-        ]
+        ],
+        "kind": "Military history museum",
+        "tagline": "From an open-air aircraft yard to Bulgaria’s chronological galleries",
+        "culture": "Use the timeline to put a uniform or flag in context, then compare it with full-size machinery from the same period outside.",
+        "rules": "Allow time to walk between displays, especially on wet paths. Follow photography signs indoors and leave time to return to the exit."
       },
       "zh": {
         "name": "保加利亚国家军事历史博物馆",
         "intro": "先在露天展区看飞机，再进室内看军服、旗帜与历史物件，把展品放回各自的时代背景。",
         "operator": "保加利亚国家军事历史博物馆负责切尔科夫纳街馆址的展览、售票和访客活动。",
         "hours": "周三至周日 10:00–18:00，售票处 17:00 关闭。",
-        "price": "成人 5.11 欧元，学生 1.02 欧元，家庭票 6.14 欧元。7 岁及以下儿童免费。",
+        "price": "成人 5.11 欧元，含露天展区和常设年代展。仅露天展区 2.05 欧元，同范围家庭票 6.14 欧元，未满 7 岁免费。符合条件的学生、退休人士和残障访客持证参观常设展为 1.02 欧元。",
         "transport": "从格奥·米列夫公园往西特尼亚科沃大道方向走，导航终点设为切尔科夫纳街 92 号入口。抵达切尔科夫纳街后看 92 号馆舍入口，给露天区和室内展多留一次进出时间。",
         "photo": "站到露天步道较远的一侧，把机身和两侧机翼都装进画面。从飞机机鼻斜前方拍一张，再到侧面补拍机翼轮廓。",
         "tips": "部分展品在户外。带件外套逛展场，进入室内后先查看拍照规则。如果同行的人对装备兴趣不同，可以各挑一类展品，最后到室内年代展会合。",
@@ -68,15 +80,27 @@ export const places: Place[] = [
           [
             "只剩半小时该看哪里？",
             "天晴选露天航空区的一段。想了解历史脉络，就在室内选一个年代集中看。"
+          ],
+          [
+            "门票包含哪些展区？",
+            "普通成人票涵盖露天展和常设年代展。只看户外可买露天展票，专题展和收藏厅另有票种。"
+          ],
+          [
+            "最迟几点能买票？",
+            "售票处 17:00 关闭，展厅 18:00 关闭。想兼顾室内和室外，建议下午早些到。"
           ]
-        ]
+        ],
+        "kind": "军事历史博物馆",
+        "tagline": "从露天飞机展区走进保加利亚的军事年代展",
+        "culture": "把制服与旗帜放回室内展厅的时间线，再回想户外装备的尺寸，就能看出同一时代在军服、徽章和车辆上留下的不同痕迹。",
+        "rules": "露天步道需要在不同展区之间走动，雨后留意湿滑处。进入展厅时按现场标识拍照，留出返回出口的时间。"
       },
       "bg": {
         "name": "Национален военноисторически музей",
         "intro": "Разгледайте самолетите на открито, после влезте при униформите, знамената и предметите, които разказват историята на експонатите.",
         "operator": "Националният военноисторически музей отговаря за изложбите, касата и програмата за посетители на ул. „Черковна“.",
         "hours": "Сряда–неделя 10:00–18:00 ч. Касата затваря в 17:00 ч.",
-        "price": "Възрастни 5,11 €, учащи 1,02 €, семеен билет 6,14 €. Деца до 7 години влизат безплатно.",
+        "price": "Редовен билет 5,11 € за двора и хронологичната експозиция. Само на открито 2,05 €, семеен билет за двора и хронологичната експозиция 6,14 €, деца под 7 години безплатно. Ученици, студенти, пенсионери и хора с увреждания плащат 1,02 € за постоянната експозиция при представяне на документ.",
         "transport": "От парк „Гео Милев“ насочете маршрута към входа на ул. „Черковна“ 92 в посока бул. „Ситняково“. На ул. „Черковна“ използвайте входа на номер 92 и предвидете време за преход от двора към залите.",
         "photo": "Отдръпнете се по алеята, за да влязат корпусът и крилата на самолета в кадъра. Снимайте самолета веднъж под ъгъл откъм носа и после отстрани, за да се види профилът на крилото.",
         "tips": "Част от експонатите са навън. Вземете връхна дреха и проверете правилата за снимане в залите. При различни интереси всеки може да избере вид експонат, а после групата да се събере в хронологичните зали.",
@@ -98,9 +122,28 @@ export const places: Place[] = [
           [
             "Какво да видя за половин час?",
             "При хубаво време изберете една редица самолети. За исторически контекст се съсредоточете върху един период в залите."
+          ],
+          [
+            "Какво включва редовният билет?",
+            "Външната и постоянната хронологична експозиция. Има отделни билети за двора, колекционните зали и временните изложби."
+          ],
+          [
+            "Докога се продават билети?",
+            "Касата затваря в 17:00 ч., а залите в 18:00 ч. За двора и залите е добре да пристигнете по-рано."
           ]
-        ]
+        ],
+        "kind": "Военноисторически музей",
+        "tagline": "От самолетите на открито до хронологичните зали на България",
+        "culture": "Намерете мястото на униформа или знаме в хронологичната зала и го съпоставете с машина от същия период в двора.",
+        "rules": "Предвидете време между експозициите, особено по мокрите алеи. В залите следвайте обозначенията за снимане и оставете време за връщане до изхода."
       }
+    },
+    "rating": {
+      "value": 4.7,
+      "count": 5344,
+      "source": "https://toprated.bg/en/best-museums-in-sofia/",
+      "publisher": "TopRated.bg",
+      "date": "2026-12-03"
     }
   },
   {
@@ -141,8 +184,20 @@ export const places: Place[] = [
           [
             "How do I add a wooded walk?",
             "Follow a main avenue in daylight and take a short out-and-back on one marked side path."
+          ],
+          [
+            "Can I visit Lake Ariana on the same walk?",
+            "Yes. Start at Eagles’ Bridge, follow the lakeshore, then join the main paths towards the stadium."
+          ],
+          [
+            "Which route suits a stroller after rain?",
+            "Use the lakeside and main paths from Eagles’ Bridge. Save the woodland paths for a drier visit."
           ]
-        ]
+        ],
+        "kind": "Historic public garden",
+        "tagline": "From Eagles’ Bridge into Sofia’s historic avenues and woodland",
+        "culture": "The lake, broad walkways and denser trees connect a city walk with the activity around the stadium. Walk from the open entrance into the shade to see the change.",
+        "rules": "Stay on public paths, follow temporary event routes and use a main avenue for the return from the woods."
       },
       "zh": {
         "name": "鲍里斯花园",
@@ -171,8 +226,20 @@ export const places: Place[] = [
           [
             "想走林地时该怎么选路线？",
             "白天沿主路向园内走，挑一条有标识的小径做短距离往返。"
+          ],
+          [
+            "阿丽亚娜湖和花园要分两次逛吗？",
+            "可以连着逛。从鹰桥入园，先走湖边，再朝体育场方向接上主步道。"
+          ],
+          [
+            "下过雨带婴儿车走哪段？",
+            "从鹰桥走湖岸与主步道，路面较湿时把林地小径留给下一次。"
           ]
-        ]
+        ],
+        "kind": "历史公共园林",
+        "tagline": "从鹰桥旁的林荫大道走进索菲亚的历史园林",
+        "culture": "从湖岸、主步道到更密的树林，花园把散步和体育场一带的城市生活串在一起。初次到访，走一遍入口附近的开阔地和林荫路，就能感受到这种变化。",
+        "rules": "沿公共步道走，遇体育活动或临时围挡时按现场导向绕行。从林地返回时优先走主路。"
       },
       "bg": {
         "name": "Борисова градина",
@@ -201,9 +268,27 @@ export const places: Place[] = [
           [
             "Как да добавя горска разходка?",
             "По светло следвайте главна алея и направете кратко отклонение по обозначена странична пътека."
+          ],
+          [
+            "Мога ли да съчетая езерото и градината?",
+            "Да. От Орлов мост минете край езерото, после се включете в главните алеи откъм стадиона."
+          ],
+          [
+            "Кой маршрут е подходящ с количка след дъжд?",
+            "Изберете брега и главните алеи откъм Орлов мост. Оставете горските пътеки за сухо време."
           ]
-        ]
+        ],
+        "kind": "Историческа обществена градина",
+        "tagline": "От Орлов мост към историческите алеи и гората на София",
+        "culture": "Езерото, широките алеи и по-гъстите дървета свързват градската разходка с оживения район на стадиона. Тръгнете от открития вход към сенчестите алеи, за да усетите промяната.",
+        "rules": "Движете се по обществените алеи, следвайте временните указания при събития и се върнете от гората по главна алея."
       }
+    },
+    "rating": {
+      "value": 4.6,
+      "count": 29372,
+      "source": "https://wanderlog.com/place/details/9645/borisova-gradina-park",
+      "publisher": "Wanderlog"
     }
   },
   {
@@ -244,8 +329,20 @@ export const places: Place[] = [
           [
             "Is it worth visiting outside the activity season?",
             "Yes. Follow the public path and look across both basins from opposite the island for a short standalone visit."
+          ],
+          [
+            "Where is a good turnaround from Eagles’ Bridge?",
+            "Turn back opposite the island. To continue into the garden, follow the water towards the stadium."
+          ],
+          [
+            "Can I count on boating or skating?",
+            "Operators run these activities seasonally. Plan the lakeside walk first and look up that day’s activities separately."
           ]
-        ]
+        ],
+        "kind": "Artificial lake and public paths",
+        "tagline": "A waterside stop between Eagles’ Bridge and the national stadium",
+        "culture": "The lakeside connects a busy city crossing with the slower pace of the park. Walk from the bridge end to a point opposite the island and pause before continuing inland.",
+        "rules": "Stay on the path beside the water and move inland if the edge is wet or icy. Seasonal activities have their own operators and tickets."
       },
       "zh": {
         "name": "阿丽亚娜湖",
@@ -274,8 +371,20 @@ export const places: Place[] = [
           [
             "不参加季节活动也值得去吗？",
             "可以。走一段公共湖岸，从小岛对岸看两个水湾，就能完成一次短游。"
+          ],
+          [
+            "从鹰桥走到哪里适合折返？",
+            "走到小岛对岸即可。想继续进园，就沿着湖朝体育场走。"
+          ],
+          [
+            "到湖边就一定能划船或滑冰吗？",
+            "这类项目按季节由场地方安排。先把湖岸散步排进行程，再查看当天项目。"
           ]
-        ]
+        ],
+        "kind": "人工湖与公共步道",
+        "tagline": "在鹰桥与国家体育场之间走一段湖岸",
+        "culture": "湖边这段路把繁忙的道路过街和园里的慢步调连起来。想体验这种落差，可以从鹰桥端走到小岛对岸，在水边停一会儿再进园。",
+        "rules": "临水时留在步道上，有积水或结冰就退到内侧路面。季节项目按湖边各运营方的安排开放和售票。"
       },
       "bg": {
         "name": "Езеро „Ариана“",
@@ -304,9 +413,27 @@ export const places: Place[] = [
           [
             "Струва ли си извън сезона на атракциите?",
             "Да. Кратка разходка по обществената алея и гледка към двата края откъм острова са достатъчни за самостоятелна спирка."
+          ],
+          [
+            "Къде да се обърна, ако идвам от Орлов мост?",
+            "Върнете се от мястото срещу острова. За по-дълга разходка следвайте брега към стадиона."
+          ],
+          [
+            "Има ли винаги лодки или пързалка?",
+            "Тези дейности се организират сезонно. Планирайте разходката по брега и проверете отделно програмата за деня."
           ]
-        ]
+        ],
+        "kind": "Изкуствено езеро и обществени алеи",
+        "tagline": "Кратка разходка край водата между Орлов мост и стадиона",
+        "culture": "Брегът е преход от оживеното кръстовище към по-бавния ритъм на парка. Тръгнете откъм моста, спрете срещу острова, после продължете навътре.",
+        "rules": "Останете на алеята и при мокър или заледен ръб се отдалечете от водата. Сезонните занимания имат отделни оператори и билети."
       }
+    },
+    "rating": {
+      "value": 4.1,
+      "count": 114,
+      "source": "https://wanderlog.com/place/details/155509",
+      "publisher": "Wanderlog"
     }
   },
   {
@@ -347,8 +474,20 @@ export const places: Place[] = [
           [
             "Do I need to step into traffic for a close-up?",
             "Stay on the riverside pavement and use a tighter crop or longer lens. Use designated crossings to change sides."
+          ],
+          [
+            "What can I look for when comparing the bridge’s different periods?",
+            "Start with the stone columns and iron railings, then look at the width from the river. The municipality records the widening in 1970."
+          ],
+          [
+            "Can I visit in the evening?",
+            "The public pavement is accessible. Daylight makes the bronze figures and ironwork easier to see."
           ]
-        ]
+        ],
+        "kind": "Historic bridge and public crossing",
+        "tagline": "Four bronze eagles above the Perlovska River",
+        "culture": "The bridge helps orient a walk into central Sofia. As you arrive on Tsarigradsko Shose, notice how the eagles mark both riverbanks, then continue towards the lake and gardens.",
+        "rules": "Stay on the pavement, leave room for others when stopping for photos and use designated crossings. Keep children beside you at the junction."
       },
       "zh": {
         "name": "索菲亚鹰桥",
@@ -377,8 +516,20 @@ export const places: Place[] = [
           [
             "拍铜鹰需要站到车道上吗？",
             "站在河边人行道，用长焦或收紧构图就能拍出细节。换岸时走指定过街设施。"
+          ],
+          [
+            "从桥上看什么能分辨新旧部分？",
+            "先看四根石柱和铸铁栏杆，再从河边看桥体宽度。市政府记录了 1970 年的扩宽工程。"
+          ],
+          [
+            "晚到还能去吗？",
+            "可以从公共人行道经过。想看铜鹰与栏杆细部，白天更合适。"
           ]
-        ]
+        ],
+        "kind": "历史桥梁与公共道路",
+        "tagline": "沿佩尔洛夫斯卡河看四座铜鹰与铸铁栏杆",
+        "culture": "鹰桥是索菲亚人辨认进城方向的地标。顺着察里格勒大道走近时，先看铜鹰如何标出河道两岸，再把它当作去湖边和花园的步行起点。",
+        "rules": "留在人行道，停下拍照时给通行的人让出空间。换边使用指定过街设施，同行儿童牵好手。"
       },
       "bg": {
         "name": "Орлов мост",
@@ -407,9 +558,27 @@ export const places: Place[] = [
           [
             "Трябва ли да изляза на платното за близък кадър?",
             "Останете на тротоара край реката и приближете кадъра с обектива. За смяна на страната използвайте обозначените пресичания."
+          ],
+          [
+            "Как да различа следите от различните периоди?",
+            "Погледнете колоните и парапетите, после ширината на моста откъм реката. Общината описва разширението от 1970 г."
+          ],
+          [
+            "Мога ли да мина вечер?",
+            "Общественият тротоар е достъпен. По светло фигурите и чугунените детайли се виждат по-добре."
           ]
-        ]
+        ],
+        "kind": "Исторически мост и обществено кръстовище",
+        "tagline": "Четири бронзови орела над Перловската река",
+        "culture": "Мостът е ориентир при влизане в центъра на София. Откъм „Цариградско шосе“ вижте как орлите отбелязват двата бряга, после продължете към езерото и градината.",
+        "rules": "Останете на тротоара, оставяйте място за преминаване, когато снимате, и пресичайте на обозначените места. Дръжте децата близо на кръстовището."
       }
+    },
+    "rating": {
+      "value": 4.4,
+      "count": 11617,
+      "source": "https://wanderlog.com/place/details/155479",
+      "publisher": "Wanderlog"
     }
   },
   {
@@ -449,8 +618,20 @@ export const places: Place[] = [
           [
             "What is different on Thursday?",
             "The National Gallery lists €2 Thursday admission. Check branch notices if Thursday falls on a holiday."
+          ],
+          [
+            "How should I plan the indoor and outdoor stops if it rains?",
+            "Start with the temporary exhibition and video room. When it clears, enter the garden and look for the star on its separate pedestal."
+          ],
+          [
+            "Can I see the red star at another National Gallery branch?",
+            "The former Party House star is displayed in the sculpture park at 7 Lachezar Stanchev Street."
           ]
-        ]
+        ],
+        "kind": "National Gallery branch and sculpture park",
+        "tagline": "Read Bulgaria’s socialist-era public art through monumental sculpture",
+        "culture": "Move from public figures outdoors to the indoor exhibition and archival film to connect the works with the period’s public narratives.",
+        "rules": "Keep to the garden paths and give the plinths space. Follow the signs for indoor photography and the film schedule."
       },
       "zh": {
         "name": "社会主义时期艺术博物馆",
@@ -479,8 +660,20 @@ export const places: Place[] = [
           [
             "周四到访有什么不同？",
             "国家美术馆列出的周四门票为 2 欧元。假日出发前查看分馆安排。"
+          ],
+          [
+            "下雨怎样安排室内和室外？",
+            "先看临时展厅，再去放映室。天气转好后走雕塑园，先找独立陈列的红星。"
+          ],
+          [
+            "在国家美术馆其他分馆能看到红星吗？",
+            "这件原党大厦顶部的红星陈列在斯坦切夫街 7 号分馆的雕塑园。"
           ]
-        ]
+        ],
+        "kind": "国家美术馆分馆与雕塑园",
+        "tagline": "从纪念性雕塑读懂保加利亚社会主义时期的公共艺术",
+        "culture": "从户外纪念性人物雕塑走到室内展厅，再看一段档案影像，可以把作品、展出空间和当时的公共叙事放在一起理解。",
+        "rules": "走雕塑园步道，给雕塑基座留出空间。馆内的拍照与影片放映安排看现场标识。"
       },
       "bg": {
         "name": "Музей на изкуството от периода на социализма",
@@ -509,9 +702,27 @@ export const places: Place[] = [
           [
             "Какво е различното в четвъртък?",
             "Националната галерия обявява вход от 2 € в четвъртък. При официален празник проверете съобщенията на филиала."
+          ],
+          [
+            "Как да подредя посещението при дъжд?",
+            "Започнете с временната изложба и видеозалата. Когато се изясни, излезте и потърсете звездата на отделния постамент."
+          ],
+          [
+            "Има ли червена звезда в друг филиал?",
+            "Звездата от бившия Партиен дом е в скулптурния парк на ул. „Лъчезар Станчев“ 7."
           ]
-        ]
+        ],
+        "kind": "Филиал на Националната галерия и скулптурен парк",
+        "tagline": "Монументалната скулптура и общественото изкуство от периода на социализма",
+        "culture": "Преминете от фигурите на открито към изложбата и архивния филм, за да свържете творбите с публичните послания на епохата.",
+        "rules": "Движете се по алеите и оставяйте пространство около постаментите. Следвайте обозначенията за снимане и програмата на прожекциите."
       }
+    },
+    "rating": {
+      "value": 4.1,
+      "count": 1460,
+      "source": "https://wanderlog.com/place/details/155444/museo-di-arte-socialista",
+      "publisher": "Wanderlog"
     }
   },
   {
@@ -528,7 +739,7 @@ export const places: Place[] = [
         "name": "Kokolandia Adventure Park",
         "intro": "Pick a rope course by the participant’s height and experience. The courses weave through the trees on the Izgrev side of Borisova Garden.",
         "operator": "Kokolandia runs admissions and supervises the adventure courses.",
-        "hours": "The city tourism listing gives 10:00–20:00 May–September and 10:00–19:00 October–April. Check the operator before a weather-sensitive visit.",
+        "hours": "Daily 10:00–17:30. Ticket sales end at 17:00.",
         "price": "The baby course costs €5 per crossing. Standard circuits listed by the operator cost €8 per crossing, with different minimum heights.",
         "transport": "Navigate to Kokolandia on Nezabravka Street near the Baba Yaga house. Use the Izgrev side of the park if coming from the east. Use both number 1 Nezabravka Street and the Baba Yaga House to identify the ticket entrance within the larger park.",
         "photo": "From ground level, use the trunks and rope bridges in the same frame without blocking the staff or participants. Frame a platform between trunks and use a foreground rope to lead the eye towards a bridge further back.",
@@ -551,14 +762,26 @@ export const places: Place[] = [
           [
             "Can I bring a pet into the activity area?",
             "The operator restricts pets, except guide dogs for people with visual impairments. Plan a separate park walk for anyone accompanying a pet."
+          ],
+          [
+            "Can we go on the ropes in the rain?",
+            "The operator closes the obstacles in bad weather. Use a main park path or switch to an indoor science visit."
+          ],
+          [
+            "How late can I buy a ticket?",
+            "Ticket sales end 30 minutes before closing. Leave time after purchasing for equipment fitting and the briefing."
           ]
-        ]
+        ],
+        "kind": "Outdoor ropes and family adventure park",
+        "tagline": "Choose a woodland ropes course in Borisova Garden",
+        "culture": "Add one hands-on challenge to a park visit. Let the least experienced participant set the difficulty and decide after the first circuit whether to try another.",
+        "rules": "Wear closed-toe shoes and wait for instructions on gear and passing order before starting. The operator closes the obstacles in bad weather."
       },
       "zh": {
         "name": "科科兰迪亚冒险公园",
         "intro": "在鲍里斯花园靠伊兹格雷夫的一侧，绳索路线从树丛中穿过。参加前按身高和经验挑选路线。",
         "operator": "科科兰迪亚负责售票和冒险路线的现场监督。",
-        "hours": "索菲亚旅游局列出的开放时间为 5–9 月 10:00–20:00，10 月至次年 4 月 10:00–19:00。天气变化时，出发前看运营方安排。",
+        "hours": "每天 10:00–17:30，售票至 17:00。",
         "price": "幼儿路线每次 5 欧元。运营方列出的标准路线每次 8 欧元，各路线最低身高不同。",
         "transport": "导航至涅扎布拉夫卡街的科科兰迪亚，靠近巴巴雅加小屋。从东面来就走公园的伊兹格雷夫一侧。用涅扎布拉夫卡街 1 号和小屋名称一起核对入口，花园较大的通用地图标记离售票点还有一段路。",
         "photo": "在地面把树干和绳桥一起拍进去，给工作人员和参与者留出通行空间。拍木平台时从树干之间找角度，用前景的绳索带向后面的树桥。",
@@ -581,14 +804,26 @@ export const places: Place[] = [
           [
             "带宠物可以进活动区吗？",
             "园方限制宠物进入，视障人士的导盲犬除外。同行者可另行安排园外散步。"
+          ],
+          [
+            "遇到雨天能上绳索吗？",
+            "园方在恶劣天气时暂停障碍活动。可以改走花园主步道或转去室内科学馆。"
+          ],
+          [
+            "几点之前还能买票？",
+            "园方公布售票在关门前半小时结束。购票后还要留出装备和讲解时间。"
           ]
-        ]
+        ],
+        "kind": "户外绳索与亲子冒险园",
+        "tagline": "到鲍里斯花园的树间选一条绳索路线",
+        "culture": "这里适合把半天公园散步加上一段亲手挑战。先由同行者中经验最少的人选难度，完成一圈后再决定要不要加下一圈。",
+        "rules": "穿包住脚趾的鞋，等工作人员讲解装备和通行顺序再上路线。恶劣天气时场方暂停障碍活动。"
       },
       "bg": {
         "name": "Приключенски парк „Коколандия“",
         "intro": "Изберете въжено трасе според ръста и опита на участника. Маршрутите минават между дърветата откъм квартал „Изгрев“.",
         "operator": "Екипът на „Коколандия“ отговаря за билетите и надзора по трасетата.",
-        "hours": "Според туристическия портал на София: май–септември 10:00–20:00 ч., октомври–април 10:00–19:00 ч. При променливо време проверете при оператора.",
+        "hours": "Всеки ден 10:00–17:30 ч. Билети се продават до 17:00 ч.",
         "price": "Бебешкият кръг е 5 € за преминаване. Стандартните кръгове по ценоразписа са по 8 € за преминаване и имат различни изисквания за ръст.",
         "transport": "Насочете се към „Коколандия“ на ул. „Незабравка“, близо до къщата на Баба Яга. От изток използвайте подхода откъм „Изгрев“. Потърсете едновременно ул. „Незабравка“ 1 и къщата на Баба Яга, за да намерите входа в големия парк.",
         "photo": "От земята съберете дърветата и въжените мостове в един кадър, без да пречите на участниците. Кадрирайте платформа между стволовете и използвайте въже на преден план като линия към мост по-навътре.",
@@ -611,9 +846,28 @@ export const places: Place[] = [
           [
             "Може ли домашен любимец в зоната за занимания?",
             "Операторът допуска изключение за кучета водачи на хора с нарушено зрение. За останалите домашни любимци планирайте разходка извън обекта."
+          ],
+          [
+            "Може ли да се катерим при дъжд?",
+            "При лошо време операторът затваря препятствията. Изберете главна паркова алея или научен център на закрито."
+          ],
+          [
+            "Докога се продават билети?",
+            "Продажбата приключва 30 минути преди затваряне. Оставете време за екипировка и инструктаж."
           ]
-        ]
+        ],
+        "kind": "Въжен и семеен приключенски парк на открито",
+        "tagline": "Изберете въжено трасе сред дърветата в Борисовата градина",
+        "culture": "Добавете едно практическо предизвикателство към парковата разходка. Нека най-неопитният участник определи трудността, а после решете дали да опитате втори кръг.",
+        "rules": "Носете затворени обувки и изчакайте инструктажа за екипировка и ред на преминаване. При лошо време препятствията се затварят."
       }
+    },
+    "rating": {
+      "value": 4.5,
+      "count": 4546,
+      "source": "https://toprated.bg/en/best-parks-in-sofia/",
+      "publisher": "TopRated.bg",
+      "date": "2026-11-29"
     }
   },
   {
@@ -653,8 +907,20 @@ export const places: Place[] = [
           [
             "How should we divide our time on a first visit?",
             "Read the daily programme first, let your child choose one exhibit to explore on each floor, and leave time for one scheduled activity."
+          ],
+          [
+            "Can we buy tickets at the desk on a weekend?",
+            "The desk sells tickets only if that slot has room. Book online in advance to reserve a specific time."
+          ],
+          [
+            "Does admission cover activities on the day?",
+            "The centre’s ticket page includes the hands-on exhibits and activities in the daily programme. Read the day’s schedule on arrival."
           ]
-        ]
+        ],
+        "kind": "Interactive children’s science centre",
+        "tagline": "Turn a prediction into an experiment across three floors",
+        "culture": "Let children’s curiosity guide the visit. Give them time to explain what they saw and try the same exhibit again before moving upstairs.",
+        "rules": "Online tickets are sold for a time slot. Leave time for entry, stroller parking and lockers if you are aiming for a scheduled activity."
       },
       "zh": {
         "name": "Muzeiko 儿童科学馆",
@@ -683,8 +949,20 @@ export const places: Place[] = [
           [
             "第一次带孩子去，怎样分配三层的时间？",
             "先看当天活动表，再让孩子每层选一个想多玩的展项，并留出时间参加一场定时活动。"
+          ],
+          [
+            "周末可以直接到售票处买吗？",
+            "时段有余位时，现场才售票。希望按指定时间进场，就提前在线选时段。"
+          ],
+          [
+            "门票包含当日活动吗？",
+            "馆方售票页说明门票涵盖常设互动展项和当日活动安排。入馆后先看当天的活动表。"
           ]
-        ]
+        ],
+        "kind": "互动儿童科学馆",
+        "tagline": "在三层互动展区里把猜想变成小实验",
+        "culture": "这趟更适合按孩子的好奇心走。让孩子解释自己刚看到的现象，再回到展项试一次，往往比赶着看完每层更有意思。",
+        "rules": "线上票按入场时段出售。计划参加定时活动时预留进馆、停放婴儿车和存包的时间。"
       },
       "bg": {
         "name": "Детски научен център „Музейко“",
@@ -713,9 +991,28 @@ export const places: Place[] = [
           [
             "Как да разпределим времето при първо посещение?",
             "Прегледайте дневната програма, оставете детето да избере по един експонат на етаж и запазете време за едно занимание по график."
+          ],
+          [
+            "Можем ли да купим билет на каса през уикенда?",
+            "На касата се продават билети при свободни места за интервала. За определен час резервирайте предварително онлайн."
+          ],
+          [
+            "Билетът включва ли заниманията за деня?",
+            "Билетът включва интерактивните експонати и събитията в дневната програма. Проверете графика при пристигане."
           ]
-        ]
+        ],
+        "kind": "Интерактивен детски научен център",
+        "tagline": "Превърнете предположението в експеримент на три етажа",
+        "culture": "Следвайте любопитството на децата. Дайте им време да обяснят какво са видели и да опитат същия експонат още веднъж, преди да продължите.",
+        "rules": "Онлайн билетите са за часови интервал. За занимание по график предвидете време за вход, оставяне на количка и ползване на шкафче."
       }
+    },
+    "rating": {
+      "value": 4.7,
+      "count": 7226,
+      "source": "https://toprated.bg/en/best-museums-in-sofia/",
+      "publisher": "TopRated.bg",
+      "date": "2026-12-03"
     }
   }
 ];
