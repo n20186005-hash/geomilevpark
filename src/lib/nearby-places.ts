@@ -1704,5 +1704,281 @@ export const places: Place[] = [
         ]
       }
     }
+  },
+  {
+    "slug": "national-gallery-the-palace",
+    "address": "пл. „Княз Александър I“ 1, 1000",
+    "source": "https://nationalgallery.bg/visiting/the-palace/",
+    "image": {
+      "path": "/nearby/national-gallery-the-palace.jpg",
+      "credit": "Национална галерия",
+      "source": "https://nationalgallery.bg/visiting/the-palace/"
+    },
+    "copy": {
+      "zh": {
+        "name": "国家美术馆王宫分馆",
+        "kind": "美术馆与历史建筑",
+        "tagline": "在索菲亚旧王宫里看当期艺术展",
+        "intro": "从亚历山大一世广场走进旧王宫，先看展览安排，再留一点时间观察楼梯和厅室。展品与原有的宫廷空间都值得细看。",
+        "operator": "国家美术馆负责王宫中央建筑与西北翼的展览空间。东北翼由国家民族志博物馆使用。",
+        "history": "亚历山大一世委托建筑师维克托·鲁姆佩尔迈尔改建原有建筑，王宫于 1882 年启用。1953 年，建筑交由美术馆和民族志博物馆使用。",
+        "design": "旧王宫保留了部分早期立面和石基。楼上的原宴会及接待空间如今用于展示艺术，房间尺度和装饰仍可看出昔日用途。",
+        "observation": "从广场看各翼之间的体量变化，再在展厅里观察高门洞和墙面装饰。",
+        "culture": "先挑一组当期展品仔细看，换厅时抬头留意宫廷建筑如何影响观看距离和动线。",
+        "hours": "周二至周日 10:00–18:00，售票至 17:30。周一与馆方所列节假日闭馆。",
+        "price": "个人票 8 欧元，周四 2 欧元。与 Kvadrat 500 或基督教艺术博物馆的双馆联票各为 15 欧元。",
+        "transport": "从鹰桥经索菲亚大学沿沙皇解放者大道向西走，在亚历山大一世广场 1 号找国家美术馆王宫分馆标识。",
+        "tips": "若只留一小时，重点看一场展览，再绕广场看建筑。",
+        "rules": "参观民族志展需另找对应博物馆入口及票务。展厅拍照按现场标识。",
+        "photo": "站在广场的人行区域，稍偏离正中拍摄，保留中央入口与侧翼的关系。",
+        "stay": "住索菲亚大学和市立花园之间，适合把王宫与鹰桥串成半日步行。",
+        "duration": "1–1.5 小时",
+        "route": [
+          "在售票处看当期展览分布",
+          "选一组临时展览，从近处读作品说明",
+          "回到广场，退后看两翼和中央立面"
+        ],
+        "faq": [
+          [
+            "王宫是看常设收藏还是临时展览？",
+            "王宫分馆以临时展览为主。想看国家美术馆常设收藏，可再去 Kvadrat 500。"
+          ],
+          [
+            "王宫票包含民族志博物馆吗？",
+            "两个博物馆各自售票。王宫分馆联票适用于官网所列的国家美术馆分馆。"
+          ],
+          [
+            "周四多少钱？",
+            "国家美术馆公布的周四入场票为 2 欧元。"
+          ],
+          [
+            "最迟几点买票？",
+            "售票处 17:30 关闭，展厅 18:00 关闭。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "National Gallery – The Palace",
+        "kind": "Art museum and historic building",
+        "tagline": "Temporary art exhibitions inside Sofia’s former royal palace",
+        "intro": "Enter from Knyaz Alexander I Square, check the exhibition plan, then leave time for the staircase and rooms as well as the artworks.",
+        "operator": "The National Gallery runs the central building and northwestern wing. The northeastern wing houses the National Ethnographic Museum.",
+        "history": "Alexander I commissioned Viktor Rumpelmayer to remodel the earlier building, and the palace opened in 1882. The state assigned it to the two museums in 1953.",
+        "design": "Parts of the earlier façade and foundations survive. The former reception and ballroom spaces now frame exhibitions, and their proportions still suggest their original use.",
+        "observation": "Compare the wings from the square, then look at the high doorways and wall decoration as you move between exhibitions.",
+        "culture": "Choose one set of works to see closely, then notice how the palace rooms shape your line of sight and the distances between artworks.",
+        "hours": "Tue–Sun 10:00–18:00. Ticket desk closes 17:30. Closed Mondays and holidays listed by the gallery.",
+        "price": "Individual admission €8, Thursday €2. A combined ticket with either Kvadrat 500 or the Museum of Christian Art is €15.",
+        "transport": "From Eagles’ Bridge, pass Sofia University and follow Tsar Osvoboditel Boulevard west. Look for the National Gallery’s Palace entrance at 1 Knyaz Alexander I Square.",
+        "tips": "With an hour, see one exhibition and walk across the square to look back at the building.",
+        "rules": "The ethnographic museum has separate visitor access and tickets. Follow the gallery signs for photography.",
+        "photo": "From the pedestrian area on the square, shoot slightly off-centre to include the entrance and a wing.",
+        "stay": "Stay between Sofia University and the City Garden for a half-day walk combining the Palace with Eagles’ Bridge.",
+        "duration": "1–1½ hours",
+        "route": [
+          "Check the current exhibition layout at the ticket desk",
+          "Choose one temporary exhibition and read its labels",
+          "Return to the square for a wider look at the façade"
+        ],
+        "faq": [
+          [
+            "Are the displays permanent?",
+            "The Palace hosts temporary exhibitions. For the National Gallery’s permanent collection, add Kvadrat 500."
+          ],
+          [
+            "Does admission include the ethnographic museum?",
+            "The two museums have separate tickets. National Gallery combined tickets cover only the gallery branches listed on its website."
+          ],
+          [
+            "How much is Thursday admission?",
+            "The National Gallery lists €2 Thursday admission."
+          ],
+          [
+            "When does the ticket desk close?",
+            "The desk closes at 17:30 and the galleries close at 18:00."
+          ]
+        ]
+      },
+      "bg": {
+        "name": "Национална галерия – Дворецът",
+        "kind": "Художествен музей и историческа сграда",
+        "tagline": "Временни изложби в бившия царски дворец на София",
+        "intro": "Влезте откъм площад „Княз Александър I“, вижте разпределението на изложбите и оставете време за стълбището и залите.",
+        "operator": "Националната галерия управлява централната част и северозападното крило. Североизточното крило се използва от Националния етнографски музей.",
+        "history": "Александър I възлага преустройството на Виктор Румпелмайер. Дворецът отваря през 1882 г. През 1953 г. сградата е предоставена на двата музея.",
+        "design": "Запазени са части от по-ранната фасада и основите. Бившите приемни и бални зали днес са изложбени пространства, а размерите им напомнят за първоначалната им роля.",
+        "observation": "Сравнете крилата откъм площада, а между изложбените зали огледайте високите отвори на вратите и стенната украса.",
+        "culture": "Изберете няколко творби за по-внимателен поглед, а при смяна на залата вижте как дворцовото пространство определя гледната точка.",
+        "hours": "Вторник–неделя 10:00–18:00 ч. Касата затваря в 17:30 ч. Затворено в понеделник и обявените празници.",
+        "price": "Индивидуален билет 8 €, в четвъртък 2 €. Комбинация с „Квадрат 500“ или Музея за християнско изкуство: 15 €.",
+        "transport": "От Орлов мост минете покрай Софийския университет на запад по бул. „Цар Освободител“. Потърсете входа на галерията на пл. „Княз Александър I“ 1.",
+        "tips": "Ако имате час, разгледайте една изложба и прекосете площада, за да видите сградата отдалеч.",
+        "rules": "Етнографският музей има отделен вход и билети. За снимане следвайте указанията на галерията.",
+        "photo": "От пешеходната част на площада снимайте леко встрани, за да включите входа и едното крило.",
+        "stay": "Настаняване между Софийския университет и Градската градина е удобно за половин ден пеша от моста до Двореца.",
+        "duration": "Час до час и половина",
+        "route": [
+          "Проверете разпределението на изложбите на касата",
+          "Изберете временна изложба и прочетете надписите",
+          "Върнете се на площада за общ поглед към фасадата"
+        ],
+        "faq": [
+          [
+            "Експозициите постоянни ли са?",
+            "Дворецът представя временни изложби. За постоянната колекция посетете и „Квадрат 500“."
+          ],
+          [
+            "Билетът включва ли Етнографския музей?",
+            "Двата музея имат отделни билети. Комбинираните билети важат за обявените филиали на галерията."
+          ],
+          [
+            "Колко струва входът в четвъртък?",
+            "Националната галерия посочва 2 € за вход в четвъртък."
+          ],
+          [
+            "Кога затваря касата?",
+            "Касата затваря в 17:30 ч., а изложбите в 18:00 ч."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "museum-of-christian-art",
+    "address": "пл. „Св. Александър Невски“, крипта на катедралата, 1000",
+    "source": "https://nationalgallery.bg/visiting/museum-of-christian-art/",
+    "image": {
+      "path": "/nearby/museum-of-christian-art.jpg",
+      "credit": "Национална галерия",
+      "source": "https://nationalgallery.bg/visiting/museum-of-christian-art/"
+    },
+    "copy": {
+      "zh": {
+        "name": "索菲亚基督教艺术博物馆",
+        "kind": "宗教艺术博物馆",
+        "tagline": "在亚历山大·涅夫斯基大教堂地下看圣像与壁画",
+        "intro": "从广场找到地下展馆入口，先选一组圣像细看，再比较手稿、壁画残片与礼仪器物的用途。",
+        "operator": "地下展馆是保加利亚国家美术馆的分馆，馆藏展品也来自国内其他博物馆和修道院。",
+        "history": "博物馆于 1965 年设立，展览追溯保加利亚地区从早期基督教到民族复兴时期的宗教艺术。",
+        "design": "展厅位于新拜占庭式大教堂地下。可把地面开阔的广场和地下集中陈列的空间连起来体验。",
+        "observation": "挑两幅不同时期的圣像，对比人物姿态、衣纹与背景，再看标签上的年代和出处。",
+        "culture": "同一主题在木板圣像、壁画与手稿中的表现各有差别。按媒介比较，比匆匆看完全部展柜更容易记住。",
+        "hours": "周二至周日 10:00–18:00，售票至 17:30。周一与馆方所列节假日闭馆。",
+        "price": "个人普通票 10 欧元，周四 2 欧元。与王宫分馆联票 15 欧元，与 Kvadrat 500 联票 18 欧元。",
+        "transport": "从鹰桥经索菲亚大学步行至亚历山大·涅夫斯基广场。到大教堂外找基督教艺术博物馆或地下展馆的指示牌。",
+        "tips": "先在广场看教堂轮廓，再下楼读展签，留足返回地面的时间。",
+        "rules": "大教堂与地下博物馆分别安排参观。展厅内请按标识拍照，避免在狭窄展柜前久站。",
+        "photo": "从广场较开阔的一侧拍大教堂与入口环境，室内按馆方标识取景。",
+        "stay": "住大教堂广场或索菲亚大学附近，适合把鹰桥、Kvadrat 500 和博物馆安排为步行行程。",
+        "duration": "45–75 分钟",
+        "route": [
+          "从广场确认地下展馆入口",
+          "先看有清楚年代标注的一组圣像",
+          "比较壁画残片与手稿，再回到广场"
+        ],
+        "faq": [
+          [
+            "进了大教堂就能看到圣像展吗？",
+            "圣像展设在地下博物馆，有独立入口和票务。到广场后找地下展馆标识。"
+          ],
+          [
+            "时间短优先看什么？",
+            "先比较两幅年代不同的圣像，再选一件壁画残片补充对照。"
+          ],
+          [
+            "能和 Kvadrat 500 同天参观吗？",
+            "可以。两馆都在广场一带，国家美术馆提供双馆联票。"
+          ],
+          [
+            "下午几点到合适？",
+            "售票到 17:30，展厅 18:00 关闭。想细看圣像和手稿，可提前一小时以上抵达。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Museum of Christian Art",
+        "kind": "Religious art museum",
+        "tagline": "Icons and frescoes beneath Alexander Nevsky Cathedral",
+        "intro": "Find the crypt museum from the square. Start with a group of icons, then compare the purposes of manuscripts, fresco fragments and liturgical objects.",
+        "operator": "The crypt museum is a branch of the National Gallery. Other museums and monasteries in Bulgaria also supply works on display.",
+        "history": "Established in 1965, the museum traces Christian art in the Bulgarian lands from early Christianity to the National Revival.",
+        "design": "The displays occupy the crypt of the Neo-Byzantine cathedral. Take in the open square above before exploring the more enclosed exhibition rooms below.",
+        "observation": "Pick two icons from different periods, compare posture, clothing and background, then read where and when they were made.",
+        "culture": "Follow one theme across a painted panel, a fresco fragment and a manuscript to see how different media handle the same subject.",
+        "hours": "Tue–Sun 10:00–18:00. Ticket desk closes 17:30. Closed Mondays and holidays listed by the gallery.",
+        "price": "Individual admission €10, Thursday €2. Combined with the Palace €15 or Kvadrat 500 €18.",
+        "transport": "From Eagles’ Bridge walk via Sofia University to Alexander Nevsky Square. Outside the cathedral, follow signs for the Museum of Christian Art or crypt.",
+        "tips": "Look at the cathedral silhouette before going downstairs and leave time to return to the square.",
+        "rules": "Plan the cathedral and crypt museum separately. Follow photography signs and keep the narrow areas beside the display cases clear.",
+        "photo": "Photograph the cathedral and approach from the open side of the square. Follow the museum signs for photos indoors.",
+        "stay": "Stay near the cathedral square or Sofia University to combine the museum, Kvadrat 500 and Eagles’ Bridge on foot.",
+        "duration": "45–75 minutes",
+        "route": [
+          "Find the crypt museum entrance from the square",
+          "Begin with a group of clearly dated icons",
+          "Compare a fresco fragment and manuscript before returning to the square"
+        ],
+        "faq": [
+          [
+            "Will I see the icon exhibition inside the cathedral proper?",
+            "The exhibitions are in the crypt museum, with a separate entrance and admission. Follow the museum signs from the square."
+          ],
+          [
+            "What should I see on a short visit?",
+            "Compare two icons from different periods, then choose one fresco fragment to see alongside them."
+          ],
+          [
+            "Can I visit Kvadrat 500 the same day?",
+            "Yes. Both are around the square, and the National Gallery offers a combined ticket."
+          ],
+          [
+            "What time should I arrive in the afternoon?",
+            "The desk closes at 17:30 and the museum at 18:00. Arrive at least an hour before closing to spend time with the icons and manuscripts."
+          ]
+        ]
+      },
+      "bg": {
+        "name": "Музей за християнско изкуство",
+        "kind": "Музей за религиозно изкуство",
+        "tagline": "Икони и стенописи под катедралата „Св. Александър Невски“",
+        "intro": "Намерете входа към криптата откъм площада. Започнете с група икони и сравнете предназначението на ръкописите, стенописните фрагменти и църковната утвар.",
+        "operator": "Музеят в криптата е филиал на Националната галерия. В експозицията има творби и от други български музеи и манастири.",
+        "history": "Музеят е създаден през 1965 г. и проследява християнското изкуство по българските земи от ранното християнство до Възраждането.",
+        "design": "Експозицията е в криптата на неовизантийската катедрала. Разгледайте открития площад, преди да слезете в по-затворените зали.",
+        "observation": "Изберете две икони от различни периоди, сравнете позите, дрехите и фона и прочетете мястото и датировката им.",
+        "culture": "Проследете една тема в икона, стенописен фрагмент и ръкопис, за да видите как различните материали променят изображението.",
+        "hours": "Вторник–неделя 10:00–18:00 ч. Касата затваря в 17:30 ч. Затворено в понеделник и обявените празници.",
+        "price": "Индивидуален билет 10 €, в четвъртък 2 €. Комбинация с Двореца 15 € или с „Квадрат 500“ 18 €.",
+        "transport": "От Орлов мост минете покрай Софийския университет до пл. „Св. Александър Невски“. Отвън следвайте указателите за музея или криптата.",
+        "tips": "Вижте силуета на храма, преди да слезете, и оставете време за връщане на площада.",
+        "rules": "Планирайте отделно катедралата и музея. Спазвайте обозначенията за снимане и оставяйте проход край витрините.",
+        "photo": "Снимайте храма и подхода от откритата част на площада. В залите следвайте указанията.",
+        "stay": "Районът на площада или Софийския университет позволява да съчетаете музея, „Квадрат 500“ и Орлов мост пеша.",
+        "duration": "45–75 минути",
+        "route": [
+          "Намерете музейния вход откъм площада",
+          "Започнете с група ясно датирани икони",
+          "Сравнете стенописен фрагмент и ръкопис, преди да се върнете на площада"
+        ],
+        "faq": [
+          [
+            "В самия храм ли е изложбата на икони?",
+            "Експозицията е в криптата, със самостоятелен вход и билет. Следвайте указателите откъм площада."
+          ],
+          [
+            "Какво да видя при кратък престой?",
+            "Сравнете две икони от различни периоди, после добавете един стенописен фрагмент."
+          ],
+          [
+            "Мога ли да съчетая музея с „Квадрат 500“?",
+            "Да. Двата музея са край площада и Националната галерия предлага комбиниран билет."
+          ],
+          [
+            "Кога да отида следобед?",
+            "Касата затваря в 17:30 ч., а музеят в 18:00 ч. За иконите и ръкописите пристигнете поне час преди затваряне."
+          ]
+        ]
+      }
+    }
   }
 ];
