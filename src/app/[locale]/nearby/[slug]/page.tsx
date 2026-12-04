@@ -1,0 +1,133 @@
+import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
+import Image from 'next/image';
+import Link from 'next/link';
+import { setRequestLocale } from 'next-intl/server';
+import Header from '@/components/Header';
+import Footer from '@/components/Footer';
+import { localCopy, nearbyPath, placeMap, places } from '@/lib/nearby';
+import { buildAlternates, ogLocale, type PublishedLocale } from '@/lib/seo';
+
+type Props = { params: Promise<{ locale: PublishedLocale; slug: string }> };
+
+export function generateStaticParams() {
+  return places.map(({ slug }) => ({ slug }));
+}
+
+function getPlace(slug: string) {
+  const place = places.find((place) => place.slug === slug);
+  if (!place) notFound();
+  return place;
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale, slug } = await params;
+  const place = getPlace(slug);
+  const copy = place.copy[locale];
+  const alternates = buildAlternates(locale, nearbyPath(slug));
+  return {
+    title: copy.name + ' | Geo Milev Park',
+    description: copy.intro,
+    alternates,
+    openGraph: {
+      title: copy.name,
+      description: copy.intro,
+      url: alternates.canonical,
+      locale: ogLocale(locale),
+      type: 'website',
+      images: place.image ? [place.image.path] : undefined,
+    },
+  };
+}
+
+function Section({ title, children }: { title: string; children: React.ReactNode }) {
+  return (
+    <section className="rounded-2xl px-5 py-6 sm:px-8" style={{ background: 'var(--bg-secondary)', border: '1px solid var(--border-color)' }}>
+      <h2 className="font-display text-2xl font-semibold mb-3">{title}</h2>
+      {children}
+    </section>
+  );
+}
+
+export default async function PlacePage({ params }: Props) {
+  const { locale, slug } = await params;
+  setRequestLocale(locale);
+  const place = getPlace(slug);
+  const copy = place.copy[locale];
+  const labels = localCopy(locale);
+  const map = placeMap(place);
+  const url = buildAlternates(locale, nearbyPath(slug)).canonical;
+  const structuredData = {
+    '@context': 'https://schema.org',
+    '@type': 'TouristAttraction',
+    name: copy.name,
+    description: copy.intro,
+    address: { '@type': 'PostalAddress', streetAddress: place.address, addressLocality: 'Sofia', addressCountry: 'BG' },
+    url,
+    hasMap: map,
+    image: place.image ? new URL(place.image.path, url).href : undefined,
+  };
+
+  return (
+    <>
+      <Header solid />
+      <main className="max-w-5xl mx-auto px-4 sm:px-6 pt-28 pb-16 space-y-6">
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\\u003c') }} />
+        <nav className="flex flex-wrap gap-x-5 gap-y-2">
+          <Link href={`/${locale}`} className="underline">{labels.home}</Link>
+          <Link href={`/${locale}${nearbyPath()}`} className="underline">{labels.directory}</Link>
+        </nav>
+        <header>
+          <h1 className="font-display text-4xl sm:text-5xl font-semibold">{copy.name}</h1>
+          <p className="mt-4 text-lg">{copy.intro}</p>
+          <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+            <span>{copy.hours}</span>
+            <a href={map} className="underline">{labels.openMap}</a>
+            <a href="#visitor-reviews" className="underline">{labels.reviews}</a>
+          </div>
+          {place.image && (
+            <figure className="mt-6">
+              <div className="relative aspect-[2/1] overflow-hidden rounded-2xl">
+                <Image src={place.image.path} alt={copy.name} fill sizes="(max-width: 1024px) 100vw, 976px" className="object-cover" priority />
+              </div>
+              <figcaption className="mt-2 text-sm"><a href={place.image.source} className="underline">{place.image.credit}</a></figcaption>
+            </figure>
+          )}
+        </header>
+        <Section title={labels.about}>
+          <p><strong>{labels.operator}</strong> · {copy.operator}</p>
+        </Section>
+        <Section title={labels.facts}>
+          <dl className="grid gap-3">
+            <div><dt className="font-semibold">{labels.address}</dt><dd>{place.address}</dd></div>
+            <div><dt className="font-semibold">{labels.duration}</dt><dd>{copy.duration}</dd></div>
+            <div><dt className="font-semibold">{labels.hours}</dt><dd>{copy.hours}</dd></div>
+            <div><dt className="font-semibold">{labels.tickets}</dt><dd>{copy.price}</dd></div>
+          </dl>
+          <a href={place.source} className="inline-block mt-4 underline">{labels.source}</a>
+        </Section>
+        <Section title={labels.transport}><p>{copy.transport}</p></Section>
+        <Section title={labels.route}>
+          <ol className="list-decimal pl-6 space-y-2">{copy.route.map((step) => <li key={step}>{step}</li>)}</ol>
+        </Section>
+        <Section title={labels.tips}><p>{copy.tips}</p></Section>
+        <Section title={labels.photos}><p>{copy.photo}</p></Section>
+        <Section title={labels.stay}><p>{copy.stay}</p></Section>
+        <div id="visitor-reviews" className="scroll-mt-20">
+          <Section title={labels.reviews}><a href={map} className="underline">{labels.openReviews}</a></Section>
+        </div>
+        <Section title={labels.map}><p>{place.address}</p><a href={map} className="underline">{labels.openMap}</a></Section>
+        <Section title={labels.faq}>
+          {labels.faqQuestions.map((question, i) => (
+            <details key={question} className="py-2">
+              <summary className="cursor-pointer font-medium">{question}</summary>
+              <p className="mt-2">{[copy.transport, copy.hours, copy.price, copy.duration, copy.photo][i]}</p>
+            </details>
+          ))}
+        </Section>
+        <Link href={`/${locale}${nearbyPath()}`} className="underline">{labels.next}</Link>
+      </main>
+      <Footer />
+    </>
+  );
+}

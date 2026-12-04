@@ -1,6 +1,10 @@
-import { useTranslations, useMessages } from 'next-intl';
+import { useTranslations, useMessages, useLocale } from 'next-intl';
+
+import Link from 'next/link';
+import { localCopy, nearbyPath } from '@/lib/nearby';
 
 export default function RelatedParks() {
+  const locale = useLocale();
   const t = useTranslations('relatedParks');
   const messages = useMessages() as any;
   const items: Array<{ name: string; desc: string }> =
@@ -17,6 +21,10 @@ export default function RelatedParks() {
         </h2>
         <p className="text-base leading-relaxed mb-10 text-center max-w-3xl mx-auto" style={{ color: 'var(--text-secondary)' }}>
           {t('subtitle')}
+        </p>
+
+        <p className="text-center mb-8">
+          <Link href={`/${locale}${nearbyPath()}`} className="font-semibold underline">{localCopy(locale).directory}</Link>
         </p>
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
