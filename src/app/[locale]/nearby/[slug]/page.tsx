@@ -56,6 +56,8 @@ export default async function PlacePage({ params }: Props) {
   const copy = place.copy[locale];
   const labels = localCopy(locale);
   const map = placeMap(place);
+  const practicalAnswers = [copy.transport, copy.price, copy.duration];
+  const questions = [...copy.faq, ...labels.faqQuestions.map((question, i) => [question, practicalAnswers[i]])];
   const url = buildAlternates(locale, nearbyPath(slug)).canonical;
   const structuredData = {
     '@context': 'https://schema.org',
@@ -82,7 +84,7 @@ export default async function PlacePage({ params }: Props) {
           <p className="mt-4 text-lg">{copy.intro}</p>
           <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
             <span>{copy.hours}</span>
-            <a href={map} className="underline">{labels.openMap}</a>
+            <a href={map} className="underline">{labels.openMap(copy.name)}</a>
             <a href="#visitor-reviews" className="underline">{labels.reviews}</a>
           </div>
           {place.image && (
@@ -94,9 +96,12 @@ export default async function PlacePage({ params }: Props) {
             </figure>
           )}
         </header>
-        <Section title={labels.about}>
-          <p><strong>{labels.operator}</strong> · {copy.operator}</p>
+        <Section title={labels.about(copy.name)}>
+          <p className="font-medium">{copy.operator}</p>
+          <p className="mt-3">{copy.history}</p>
         </Section>
+        <Section title={labels.tips}><p>{copy.tips}</p></Section>
+        <Section title={labels.design}><p>{copy.design}</p></Section>
         <Section title={labels.facts}>
           <dl className="grid gap-3">
             <div><dt className="font-semibold">{labels.address}</dt><dd>{place.address}</dd></div>
@@ -107,21 +112,21 @@ export default async function PlacePage({ params }: Props) {
           <a href={place.source} className="inline-block mt-4 underline">{labels.source}</a>
         </Section>
         <Section title={labels.transport}><p>{copy.transport}</p></Section>
+        <Section title={labels.observation}><p>{copy.observation}</p></Section>
         <Section title={labels.route}>
           <ol className="list-decimal pl-6 space-y-2">{copy.route.map((step) => <li key={step}>{step}</li>)}</ol>
         </Section>
-        <Section title={labels.tips}><p>{copy.tips}</p></Section>
         <Section title={labels.photos}><p>{copy.photo}</p></Section>
         <Section title={labels.stay}><p>{copy.stay}</p></Section>
         <div id="visitor-reviews" className="scroll-mt-20">
           <Section title={labels.reviews}><a href={map} className="underline">{labels.openReviews}</a></Section>
         </div>
-        <Section title={labels.map}><p>{place.address}</p><a href={map} className="underline">{labels.openMap}</a></Section>
+        <Section title={labels.map}><p>{place.address}</p><a href={map} className="underline">{labels.openMap(copy.name)}</a></Section>
         <Section title={labels.faq}>
-          {labels.faqQuestions.map((question, i) => (
+          {questions.map(([question, answer]) => (
             <details key={question} className="py-2">
               <summary className="cursor-pointer font-medium">{question}</summary>
-              <p className="mt-2">{[copy.transport, copy.hours, copy.price, copy.duration, copy.photo][i]}</p>
+              <p className="mt-2">{answer}</p>
             </details>
           ))}
         </Section>

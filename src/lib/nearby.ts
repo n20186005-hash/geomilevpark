@@ -5,6 +5,10 @@ type Translation = {
   name: string;
   intro: string;
   operator: string;
+  history: string;
+  design: string;
+  observation: string;
+  faq: [string, string][];
   hours: string;
   price: string;
   transport: string;
@@ -29,27 +33,27 @@ export { places };
 export const labels = {
   en: {
     directory: 'Places to visit near Geo Milev Park', directoryIntro: 'Plan a second stop in Sofia, from a forest walk to hands-on science and museum collections.',
-    home: 'Geo Milev Park', about: 'About the attraction', operator: 'Management', facts: 'Visitor information', address: 'Address or entrance',
+    home: 'Geo Milev Park', about: (name: string) => `About ${name}`, design: 'Architecture and landscape', observation: 'What to look for', facts: 'Visitor information', address: 'Address or entrance',
     duration: 'Suggested time', hours: 'Opening hours', tickets: 'Tickets and fees', transport: 'Getting there', route: 'Suggested route',
     tips: 'Planning tips', photos: 'Photo spot', stay: 'Where to stay', reviews: 'Visitor reviews', openReviews: 'Read reviews on Google Maps',
-    map: 'Address and directions', openMap: 'Open in Google Maps', source: 'Visitor information and announcements', faq: 'Frequently asked questions', next: 'More places nearby',
-    faqQuestions: ['Which entrance should I use?', 'When can I visit?', 'What does it cost?', 'How long should I allow?', 'What is worth photographing?'],
+    map: 'Address and directions', openMap: (name: string) => `Find ${name} on Google Maps`, source: 'Visitor information and announcements', faq: 'Frequently asked questions', next: 'More places nearby',
+    faqQuestions: ['Which entrance should I use?', 'What does it cost?', 'How long should I allow?'],
   },
   zh: {
     directory: '格奥·米列夫公园周边景点', directoryIntro: '从公园出发，在索菲亚安排下一站。森林步道、互动科学馆和博物馆都有各自的游览路线。',
-    home: '格奥·米列夫公园', about: '关于景点', operator: '管理主体', facts: '基础信息', address: '地址或入口',
+    home: '格奥·米列夫公园', about: (name: string) => `关于${name}`, design: '建筑与景观特色', observation: '现场观察重点', facts: '基础信息', address: '地址或入口',
     duration: '建议停留', hours: '开放时间', tickets: '门票与费用', transport: '交通方式', route: '游览路线',
     tips: '游览建议', photos: '拍照机位', stay: '住宿建议', reviews: '游客评价', openReviews: '在 Google 地图查看游客评价',
-    map: '地址与导航', openMap: '打开 Google 地图', source: '查看景点游览信息与公告', faq: '常见问题', next: '更多周边景点',
-    faqQuestions: ['导航应该定位到哪里？', '什么时候可以去？', '参观需要多少钱？', '建议安排多长时间？', '哪里适合拍照？'],
+    map: '地址与导航', openMap: (name: string) => `在 Google 地图查找${name}`, source: '查看景点游览信息与公告', faq: '常见问题', next: '更多周边景点',
+    faqQuestions: ['导航应该定位到哪里？', '参观需要多少钱？', '建议安排多长时间？'],
   },
   bg: {
     directory: 'Забележителности край парк „Гео Милев“', directoryIntro: 'Планирайте следващата си спирка в София: разходка в гората, интерактивна наука или музейна колекция.',
-    home: 'Парк „Гео Милев“', about: 'За мястото', operator: 'Управление', facts: 'Информация за посещение', address: 'Адрес или вход',
+    home: 'Парк „Гео Милев“', about: (name: string) => `За ${name}`, design: 'Архитектура и пейзаж', observation: 'Какво да разгледате', facts: 'Информация за посещение', address: 'Адрес или вход',
     duration: 'Препоръчително време', hours: 'Работно време', tickets: 'Билети и такси', transport: 'Как да стигнете', route: 'Маршрут за посещение',
     tips: 'Съвети за посещение', photos: 'Място за снимки', stay: 'Къде да отседнете', reviews: 'Отзиви на посетители', openReviews: 'Отзиви в Google Карти',
-    map: 'Адрес и упътване', openMap: 'Отворете в Google Карти', source: 'Информация и съобщения за посещения', faq: 'Често задавани въпроси', next: 'Още места наблизо',
-    faqQuestions: ['Към кой вход да се насоча?', 'Кога мога да посетя мястото?', 'Колко струва посещението?', 'Колко време да предвидя?', 'Къде да снимам?'],
+    map: 'Адрес и упътване', openMap: (name: string) => `Намерете ${name} в Google Карти`, source: 'Информация и съобщения за посещения', faq: 'Често задавани въпроси', next: 'Още места наблизо',
+    faqQuestions: ['Към кой вход да се насоча?', 'Колко струва посещението?', 'Колко време да предвидя?'],
   },
 };
 
