@@ -2532,5 +2532,281 @@ export const places: Place[] = [
         ]
       }
     }
+  },
+  {
+    "slug": "ancient-serdica-complex",
+    "address": "пл. „Независимост“ и бул. „Княгиня Мария Луиза“ 2, 1000",
+    "source": "https://sofiahistorymuseum.bg/en/chain-offices/serdica-ancient-cultural-and-communicative-complex",
+    "image": {
+      "path": "/nearby/ancient-serdica-complex.jpg",
+      "credit": "Регионален исторически музей – София",
+      "source": "https://sofiahistorymuseum.bg/en/chain-offices/serdica-ancient-cultural-and-communicative-complex"
+    },
+    "copy": {
+      "zh": {
+        "name": "古塞尔迪卡遗址展区",
+        "kind": "罗马城市遗址",
+        "tagline": "在塞尔迪卡地铁站旁沿罗马旧街走一段",
+        "intro": "从独立广场下到拉尔戈公共区，沿罗马街道辨认石铺路与房屋墙基，再去玛丽亚·路易莎大道 2 号的售票展区。",
+        "operator": "索菲亚地区历史博物馆在分馆页面公布展区的游览和票务安排。",
+        "history": "遗址在索菲亚中心区改造和地铁二号线施工时继续发掘。这里展出的街道与住宅反映了古塞尔迪卡的城市布局。",
+        "design": "拉尔戈玻璃顶下保留了连接古城东西门的道路遗迹。另一展区展示浴场、住宅和早期基督教建筑的遗存。",
+        "observation": "沿石板路看门槛和墙基的间距，分辨公共街道与街边建筑。",
+        "culture": "到售票展区找费利克斯马赛克，把室内地面与街道的铺装对照起来看。",
+        "hours": "拉尔戈公共区每天 07:00–22:00。考古展区周二至周日 10:00–18:00，17:30 停止入场。",
+        "price": "拉尔戈公共区免费；考古展区单独售票，票种见博物馆页面。",
+        "transport": "搭地铁到塞尔迪卡站，从独立广场旁进入拉尔戈。若要参观售票展区，导航至玛丽亚·路易莎大道 2 号。",
+        "tips": "若只有半小时，先把公共区的街道与街边墙基看清楚。",
+        "rules": "公共通道有人穿行，拍照时留出通道。遗迹请从步道上看。",
+        "photo": "从步道斜拍罗马街道，把玻璃顶与墙基收在同一画面里。",
+        "stay": "住塞尔迪卡站或班斯基广场附近，方便把遗址和历史博物馆排在同一天。",
+        "duration": "45–90 分钟",
+        "route": [
+          "先走玻璃顶下的罗马街道",
+          "到大道 2 号看考古展和马赛克",
+          "回到地面，向班斯基广场步行"
+        ],
+        "faq": [
+          [
+            "周一可以参观哪一部分？",
+            "周一可走拉尔戈公共区。玛丽亚·路易莎大道 2 号的售票考古展周二至周日开放。"
+          ],
+          [
+            "在哪里能看到费利克斯马赛克？",
+            "到玛丽亚·路易莎大道下方的考古展区找马赛克及对应展签。"
+          ],
+          [
+            "地铁入口和展览入口一样吗？",
+            "地铁站旁可进入公共区。参观售票展请按大道 2 号的博物馆标识前往。"
+          ],
+          [
+            "从遗址怎样接着去历史博物馆？",
+            "回地面后朝班斯基广场走，在广场 1 号找旧矿泉浴场主馆。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Ancient Serdica Archaeological Complex",
+        "kind": "Roman urban archaeological site",
+        "tagline": "Walk a Roman street beside Serdika metro",
+        "intro": "Descend from Independence Square into the public Largo, follow the paving and wall lines, then continue to the ticketed exhibition at 2 Maria Luiza Boulevard.",
+        "operator": "The Regional History Museum – Sofia publishes the archaeological exhibition’s visitor and ticket information among its sites.",
+        "history": "Excavation continued during work on central Sofia and the second metro line. The streets and houses on view show the layout of ancient Serdica.",
+        "design": "Under the glass roofs, the Largo preserves part of a street connecting the ancient gates. The other exhibition includes remains of baths, homes and early Christian buildings.",
+        "observation": "Follow the paving and note gaps between thresholds and wall lines to distinguish the public street from the buildings alongside it.",
+        "culture": "In the ticketed exhibition look for the Felix mosaic, then compare its indoor setting with the street paving.",
+        "hours": "Public Largo daily 07:00–22:00. Archaeological exhibition Tue–Sun 10:00–18:00, last admission 17:30.",
+        "price": "The public Largo is free. The archaeological exhibition has separate admission listed on the museum’s page.",
+        "transport": "Take the metro to Serdika and enter the Largo near Independence Square. For the ticketed exhibition use 2 Knyaginya Maria Luiza Boulevard.",
+        "tips": "With half an hour, concentrate on the street and side walls in the public Largo.",
+        "rules": "Leave space for people using the walkways and view the ruins from the visitor paths.",
+        "photo": "Shoot along the street from the edge of the path to include both the glass roof and surviving walls.",
+        "stay": "Stay near Serdika or Banski Square to combine the ruins and city history museum in one day.",
+        "duration": "45–90 minutes",
+        "route": [
+          "Start along the Roman street beneath the glass roofs",
+          "Continue to number 2 for the archaeological exhibition and mosaic",
+          "Return above ground and walk towards Banski Square"
+        ],
+        "faq": [
+          [
+            "What can I visit on Monday?",
+            "Use the public Largo. The ticketed archaeological exhibition at number 2 opens Tuesday to Sunday."
+          ],
+          [
+            "Where is the Felix mosaic?",
+            "Look for it in the archaeological exhibition beneath Maria Luiza Boulevard."
+          ],
+          [
+            "Is the metro entrance the ticketed entrance?",
+            "The station is beside the public area. Follow the museum signs at number 2 for the ticketed exhibition."
+          ],
+          [
+            "How do I continue to the history museum?",
+            "Go above ground and walk to Banski Square. The former mineral baths at number 1 house the main museum."
+          ]
+        ]
+      },
+      "bg": {
+        "name": "Античен културно-комуникационен комплекс „Сердика“",
+        "kind": "Римски археологически комплекс",
+        "tagline": "По римска улица край метростанция „Сердика“",
+        "intro": "Слезте от площад „Независимост“ в свободната зона на Ларгото, проследете настилката и зидовете, после посетете платената експозиция на булеварда.",
+        "operator": "Регионалният исторически музей – София публикува условията за посещение и билетите за археологическата експозиция.",
+        "history": "Разкопките продължават при преустройството на центъра и изграждането на втория метродиаметър. Видимите улици и къщи показват плана на антична Сердика.",
+        "design": "Под стъклените куполи е запазен участък от улицата между древните порти. В другата експозиция има останки от бани, жилища и раннохристиянски сгради.",
+        "observation": "Проследете настилката и разстоянията между праговете и зидовете, за да различите обществената улица от сградите край нея.",
+        "culture": "В платената експозиция потърсете мозайката „Феликс“ и сравнете вътрешната настилка с уличната.",
+        "hours": "Ларгото всеки ден 07:00–22:00 ч. Археологическата експозиция вторник–неделя 10:00–18:00 ч., последен вход 17:30 ч.",
+        "price": "Ларгото е със свободен достъп. Археологическата експозиция е с отделен билет, обявен от музея.",
+        "transport": "Слезте на метростанция „Сердика“ и влезте в Ларгото при площад „Независимост“. За платената експозиция отидете на бул. „Княгиня Мария Луиза“ 2.",
+        "tips": "Ако имате половин час, огледайте улицата и зидовете в свободната зона.",
+        "rules": "Оставяйте място за преминаване и разглеждайте останките от посетителските алеи.",
+        "photo": "Снимайте по оста на улицата от ръба на пътеката, за да включите купола и зидовете.",
+        "stay": "Около метростанция „Сердика“ или площад „Бански“ лесно ще съчетаете комплекса с историческия музей.",
+        "duration": "45–90 минути",
+        "route": [
+          "Започнете по римската улица под куполите",
+          "На номер 2 разгледайте археологическата изложба и мозайката",
+          "Качете се на повърхността и тръгнете към площад „Бански“"
+        ],
+        "faq": [
+          [
+            "Какво мога да видя в понеделник?",
+            "Можете да минете през свободната зона. Платената археологическа експозиция работи от вторник до неделя."
+          ],
+          [
+            "Къде е мозайката „Феликс“?",
+            "Потърсете я в археологическата експозиция под бул. „Княгиня Мария Луиза“."
+          ],
+          [
+            "Входът на метрото ли е входът за платената част?",
+            "Станцията е до свободната зона. За платената част следвайте указателите на номер 2."
+          ],
+          [
+            "Как да продължа към историческия музей?",
+            "Качете се на повърхността и тръгнете към площад „Бански“. Основната сграда е в бившата баня на номер 1."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "st-sophia-basilica-archaeological-level",
+    "address": "ул. „Париж“ 2, 1000",
+    "source": "https://www.sofiahistorymuseum.bg/en/chain-offices/%E2%80%9Cst-sofia%E2%80%9D-basilica-archeological-level",
+    "image": {
+      "path": "/nearby/st-sophia-basilica-archaeological-level.jpg",
+      "credit": "Регионален исторически музей – София",
+      "source": "https://www.sofiahistorymuseum.bg/en/chain-offices/%E2%80%9Cst-sofia%E2%80%9D-basilica-archeological-level"
+    },
+    "copy": {
+      "zh": {
+        "name": "圣索菲亚教堂地下考古展区",
+        "kind": "地下考古遗址",
+        "tagline": "在圣索菲亚红砖教堂下看古塞尔迪卡的墓室与早期教堂遗迹",
+        "intro": "从巴黎街入口下到遗址层，先辨认砖砌墓室，再找展签标注的不同阶段教堂墙基。",
+        "operator": "地下考古展区由索菲亚地区历史博物馆管理，地面教堂与地下展区各有参观动线。",
+        "history": "遗址包含古塞尔迪卡东部墓地和三座早期教堂的遗存。如今的第四座教堂约建于五世纪末至六世纪初。",
+        "design": "地下可对照石棺、砖砌拱顶墓和叠在一起的墙基。沿展线看，能分清墓室顶部和教堂基础。",
+        "observation": "先看砖层如何弯成拱顶，再找展签上墓室年代与结构的差异。",
+        "culture": "结合墓葬和早期教堂遗迹，观察这块高地在晚期古代如何被用作墓地和宗教空间。",
+        "hours": "5 月至 10 月每天 10:00–17:30；11 月至次年 4 月周二至周日 10:00–17:30。",
+        "price": "成人 4 欧元，优惠票 1.50 欧元，家庭票 8 欧元。相机拍摄按馆方价目表另收费。",
+        "transport": "从亚历山大·涅夫斯基广场步行到圣索菲亚红砖教堂。地下展区入口地址为巴黎街 2 号，找考古展区标识。",
+        "tips": "安排 45 分钟以上，给地下展签和回地面的时间留出余量。",
+        "rules": "地下通道有台阶，步行时留意高差。拍摄前先问售票处，馆方为相机和录像设备列出独立收费项目。",
+        "photo": "地面可从广场侧拍红砖外墙和穹顶。地下如需拍照，先在售票处询问。",
+        "stay": "住索菲亚大学或大教堂广场一带，适合与 Kvadrat 500 和鹰桥同日步行。",
+        "duration": "45–75 分钟",
+        "route": [
+          "从巴黎街下到地下展区",
+          "先看砖墓和石棺，再对照早期教堂的基础",
+          "回到地面，从广场看红砖教堂外观"
+        ],
+        "faq": [
+          [
+            "地下考古展在亚历山大·涅夫斯基大教堂里吗？",
+            "展区在广场旁的圣索菲亚红砖教堂下，入口地址为巴黎街 2 号。"
+          ],
+          [
+            "冬季周一开门吗？",
+            "11 月至次年 4 月周一闭馆，5 至 10 月每天开放。"
+          ],
+          [
+            "一家人怎么买票？",
+            "两位成人和最多三名未满 18 岁的孩子可买 8 欧元家庭票。"
+          ],
+          [
+            "地下可以用相机拍摄吗？",
+            "售票处有相机拍摄票，馆方列价 7.67 欧元。录像设备另计。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "St Sophia Basilica Archaeological Level",
+        "kind": "Underground archaeological site",
+        "tagline": "Ancient Serdica’s tombs and churches beneath the red-brick basilica",
+        "intro": "Descend from Paris Street to see brick tombs and look for labels marking the foundations of successive churches.",
+        "operator": "The Regional History Museum – Sofia manages the archaeological level. The basilica above and the archaeological visit have separate approaches.",
+        "history": "The site combines ancient Serdica’s eastern necropolis with remains of three earlier churches. The present basilica is the fourth, dating to around the late fifth or early sixth century.",
+        "design": "Compare stone sarcophagi, vaulted brick tombs and overlapping walls underground. The visitor path makes it possible to distinguish tomb vaults from church foundations.",
+        "observation": "Look at how the courses of brick curve into a vault, then use the labels to compare dates and construction.",
+        "culture": "Consider the tombs alongside the church remains to see how the ground served burial and religious functions in late antiquity.",
+        "hours": "May–Oct daily 10:00–17:30. Nov–Apr Tue–Sun 10:00–17:30.",
+        "price": "Adults €4, concession €1.50, family €8. Camera photography is listed as a separate charge.",
+        "transport": "From Alexander Nevsky Square, walk to the red-brick St Sophia Basilica. Find the archaeological entrance at 2 Paris Street.",
+        "tips": "Allow 45 minutes or more for labels and the return above ground.",
+        "rules": "Watch for steps and level changes underground. Ask at the desk about separate charges for camera and video equipment.",
+        "photo": "From the square photograph the red-brick exterior and dome. Ask the desk before taking photos below.",
+        "stay": "Stay near Sofia University or the cathedral square to combine Kvadrat 500, the basilica and Eagles’ Bridge.",
+        "duration": "45–75 minutes",
+        "route": [
+          "Descend to the site from Paris Street",
+          "Compare brick tombs, sarcophagi and early church foundations",
+          "Return to the square for the exterior of the basilica"
+        ],
+        "faq": [
+          [
+            "Is this under Alexander Nevsky Cathedral?",
+            "It is below the red-brick St Sophia Basilica beside the square. Use the entrance at 2 Paris Street."
+          ],
+          [
+            "Does it open on Mondays in winter?",
+            "Closed Mondays from November to April. Open daily from May to October."
+          ],
+          [
+            "Is there a family ticket?",
+            "The €8 family ticket covers two adults and up to three children under 18."
+          ],
+          [
+            "Can I use a camera underground?",
+            "The museum lists a €7.67 camera fee. Video equipment is priced separately."
+          ]
+        ]
+      },
+      "bg": {
+        "name": "Археологическо ниво на базиликата „Св. София“",
+        "kind": "Подземен археологически обект",
+        "tagline": "Гробници и ранни църкви под червената базилика",
+        "intro": "Слезте откъм ул. „Париж“, разгледайте тухлените гробници и потърсете обозначените основи на последователните църкви.",
+        "operator": "Археологическото ниво се управлява от Регионалния исторически музей – София. Храмът и подземната експозиция имат отделни подходи.",
+        "history": "Обектът включва източния некропол на антична Сердика и останки от три по-ранни църкви. Днешната, четвърта базилика е от края на V или началото на VI век.",
+        "design": "Сравнете каменните саркофази, засводените тухлени гробници и застъпващите се зидове. Алеята помага да се разграничат сводовете от църковните основи.",
+        "observation": "Вижте как редовете тухли образуват свод, после сравнете датировката и градежа по надписите.",
+        "culture": "Разгледайте гробниците заедно с църковните останки, за да видите как теренът е използван за погребения и богослужение в късната античност.",
+        "hours": "Май–октомври всеки ден 10:00–17:30 ч. Ноември–април вторник–неделя 10:00–17:30 ч.",
+        "price": "Възрастни 4 €, намален билет 1,50 €, семеен билет 8 €. Снимането с фотоапарат се заплаща отделно.",
+        "transport": "От пл. „Св. Александър Невски“ тръгнете към червената базилика „Св. София“. Входът за археологическото ниво е на ул. „Париж“ 2.",
+        "tips": "Предвидете поне 45 минути за надписите и връщането на повърхността.",
+        "rules": "Внимавайте за стъпала и денивелация. За фотоапарат и видеокамера попитайте на касата за отделните цени.",
+        "photo": "От площада снимайте червената фасада и купола. Преди снимане в подземието попитайте на касата.",
+        "stay": "Около Софийския университет или площада лесно ще съчетаете „Квадрат 500“, базиликата и Орлов мост.",
+        "duration": "45–75 минути",
+        "route": [
+          "Слезте откъм ул. „Париж“",
+          "Сравнете тухлените гробници, саркофазите и църковните основи",
+          "Върнете се на площада за поглед към фасадата"
+        ],
+        "faq": [
+          [
+            "Обектът под „Св. Александър Невски“ ли е?",
+            "Не. Той е под червената базилика „Св. София“ край площада, с вход на ул. „Париж“ 2."
+          ],
+          [
+            "Работи ли в понеделник през зимата?",
+            "От ноември до април понеделник е почивен. От май до октомври е отворено всеки ден."
+          ],
+          [
+            "Има ли семеен билет?",
+            "Билетът за 8 € е за двама възрастни с до три деца под 18 г."
+          ],
+          [
+            "Мога ли да снимам с фотоапарат?",
+            "Музеят обявява цена 7,67 € за снимане с фотоапарат. Видеокамерата се таксува отделно."
+          ]
+        ]
+      }
+    }
   }
 ];
