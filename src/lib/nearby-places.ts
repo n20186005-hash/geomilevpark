@@ -1014,5 +1014,419 @@ export const places: Place[] = [
       "publisher": "TopRated.bg",
       "date": "2026-12-03"
     }
+  },
+  {
+    "slug": "national-anthropological-museum",
+    "address": "бул. „Цариградско шосе“ 73, 1113",
+    "source": "https://www.nambg.com/contacts",
+    "image": {
+      "path": "/nearby/national-anthropological-museum.jpg",
+      "credit": "ИЕМПАМ – БАН",
+      "source": "https://iempam.bas.bg/En/structure/museum_En.html"
+    },
+    "copy": {
+      "zh": {
+        "name": "保加利亚国家人类学博物馆",
+        "kind": "人类学博物馆",
+        "tagline": "从考古线索看见过去居民的面孔",
+        "intro": "馆内依历史时期陈列面貌复原与人体测量资料。先看一组头像，再读它所依据的骨骼与考古背景，参观思路就清楚了。",
+        "operator": "博物馆由保加利亚科学院实验形态学、病理学与人类学研究所管理。",
+        "history": "常设展从史前时期向古代、中世纪和民族复兴时期展开，呈现保加利亚地区人口的历史。",
+        "design": "临街入口所在建筑有柱列与拱形开口。进馆后的看点是按年代排列的展柜和立体头像。",
+        "observation": "比较两尊不同时期的复原像，再读标签里的出土地点与年代。",
+        "culture": "请把头像与旁边的资料一起读，逐项看研究者如何从考古记录解释个体生活。",
+        "hours": "6 月至 9 月周二至周日，10 月至次年 5 月周二至周六，均为 09:00–16:30。",
+        "price": "成人 6 欧元、学生 4 欧元、退休人士 3 欧元、家庭普通票 10 欧元。每月最后一个周六免费，讲解另计。",
+        "transport": "导航到察里格勒大道 73 号。沿大道走时以门牌确认入口，从指定过街设施抵达馆舍一侧。",
+        "tips": "安排一小时慢慢读标签。",
+        "rules": "团体与外语讲解先联系馆方。",
+        "photo": "从人行道退一步，把外立面的柱列和拱门放进同一画面。",
+        "stay": "住在普利斯卡一带适合串联大道沿线场馆，住鹰桥附近则便于结合市中心步行行程。",
+        "duration": "约 1 小时",
+        "route": [
+          "先在入口确认常设展起点",
+          "沿年代次序看两组复原头像",
+          "最后停在一件带测量说明的展品前"
+        ],
+        "faq": [
+          [
+            "英文讲解怎么预约？",
+            "通过馆方联系页面提前询问时段，英文或法文讲解另计费。"
+          ],
+          [
+            "免费开放日包含讲解吗？",
+            "每月最后一个周六免费参观，讲解服务单独收费。"
+          ],
+          [
+            "夏季周日可以去吗？",
+            "6 至 9 月周日开放，其他月份安排周二至周六参观。"
+          ],
+          [
+            "一家人怎样选票？",
+            "两位成人带未满 18 岁的孩子可选家庭票，普通入场和含保加利亚语讲解是不同票种。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "National Anthropological Museum",
+        "kind": "Anthropology museum",
+        "tagline": "Meet faces reconstructed from archaeological evidence",
+        "intro": "The galleries arrange facial reconstructions and measurement evidence by period. Start with a portrait, then read its archaeological context.",
+        "operator": "The museum is run by the Institute of Experimental Morphology, Pathology and Anthropology of the Bulgarian Academy of Sciences.",
+        "history": "The permanent exhibition traces populations in the Bulgarian lands from prehistory through antiquity, the Middle Ages and the National Revival.",
+        "design": "Look for columns and arched openings on the street-facing building. Inside, the cases and portrait heads follow a chronological arrangement.",
+        "observation": "Compare reconstructed faces from two periods and read each label for the site and date.",
+        "culture": "Read the portrait and label together to see how researchers use the archaeological record to interpret an individual life.",
+        "hours": "June–September Tue–Sun, October–May Tue–Sat, 09:00–16:30.",
+        "price": "Adults €6, students €4, pensioners €3, standard family admission €10. Free on the last Saturday of each month. Tours are separate.",
+        "transport": "Set the destination to 73 Tsarigradsko Shose. Check the street number and use a designated crossing to reach the museum side.",
+        "tips": "Allow an hour to read the labels.",
+        "rules": "Contact the museum ahead for group or foreign-language tours.",
+        "photo": "Step back on the pavement and frame the columns with the arched openings.",
+        "stay": "Stay around Pliska for stops along the boulevard or near Eagles’ Bridge for a walk into central Sofia.",
+        "duration": "About 1 hour",
+        "route": [
+          "Find the start of the permanent exhibition",
+          "Follow the timeline through two groups of reconstructions",
+          "Finish with an exhibit that explains measurement"
+        ],
+        "faq": [
+          [
+            "How do I arrange an English tour?",
+            "Use the museum contact page to check times in advance. English and French tours cost extra."
+          ],
+          [
+            "Is a tour included on the free Saturday?",
+            "Admission is free on the last Saturday of each month. Tours are charged separately."
+          ],
+          [
+            "Can I visit on a Sunday in summer?",
+            "Yes, from June to September. From October to May visit Tuesday to Saturday."
+          ],
+          [
+            "Which family ticket should we buy?",
+            "Two adults with children under 18 can choose standard admission or admission with a Bulgarian-language tour."
+          ]
+        ]
+      },
+      "bg": {
+        "name": "Национален антропологичен музей",
+        "kind": "Антропологичен музей",
+        "tagline": "Лица, възстановени по археологически данни",
+        "intro": "Залите подреждат възстановки на лица и данни от измервания по периоди. Започнете с портрет и прочетете археологическия му контекст.",
+        "operator": "Музеят се управлява от Института по експериментална морфология, патология и антропология при БАН.",
+        "history": "Постоянната експозиция проследява населението по българските земи от Праисторията през Античността и Средновековието до Възраждането.",
+        "design": "Откъм улицата се виждат колони и арки. Вътре витрините и портретните възстановки следват хронология.",
+        "observation": "Сравнете лица от два периода и потърсете на табелките мястото и датировката.",
+        "culture": "Разгледайте портрета заедно с надписа, за да видите как археологическите данни помагат да се опише животът на човека.",
+        "hours": "Юни–септември: вторник–неделя. Октомври–май: вторник–събота, 09:00–16:30 ч.",
+        "price": "Възрастни 6 €, учащи 4 €, пенсионери 3 €, семеен билет без беседа 10 €. Последната събота на месеца е безплатна. Беседите се плащат отделно.",
+        "transport": "Задайте бул. „Цариградско шосе“ 73. Проверете номера и пресечете на обозначено място към музея.",
+        "tips": "Предвидете час за надписите.",
+        "rules": "За групи и беседи на чужд език се свържете предварително с музея.",
+        "photo": "Отдръпнете се по тротоара, за да съберете колоните и арките в един кадър.",
+        "stay": "Районът на Плиска е удобен за обекти по булеварда, а около Орлов мост сте близо до центъра.",
+        "duration": "Около час",
+        "route": [
+          "Намерете началото на постоянната експозиция",
+          "Проследете хронологията през две групи възстановки",
+          "Завършете с експонат, който обяснява измерванията"
+        ],
+        "faq": [
+          [
+            "Как да запиша беседа на английски?",
+            "Уговорете час чрез контактите на музея. Беседите на английски и френски се заплащат отделно."
+          ],
+          [
+            "В безплатната събота включена ли е беседа?",
+            "Входът е свободен в последната събота на месеца, а беседите се плащат отделно."
+          ],
+          [
+            "Мога ли да отида в неделя през лятото?",
+            "Да, от юни до септември. От октомври до май посещенията са от вторник до събота."
+          ],
+          [
+            "Кой семеен билет да вземем?",
+            "За двама възрастни с деца под 18 г. има вход без беседа и вариант с беседа на български."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "technomagicland",
+    "address": "бул. „Цариградско шосе“ 111Б, 1784",
+    "source": "https://technomagicland.com/en/exhibition",
+    "image": {
+      "path": "/nearby/technomagicland.jpg",
+      "credit": "TechnoMagicLand",
+      "source": "https://technomagicland.com/en/exhibition"
+    },
+    "copy": {
+      "zh": {
+        "name": "TechnoMagicLand 科学中心",
+        "kind": "互动科学中心",
+        "tagline": "在索菲亚科技园亲手试验光、影和错觉",
+        "intro": "不要急着逛完整个展厅。挑一项光影或视觉实验，先做个猜想，再改变条件看看结果。",
+        "operator": "中心由 TechnoMagicLand 团队运营，常设展位于索菲亚科技园的 Experimentarium。",
+        "history": "这座科学中心把物理现象和技术原理转化成访客能够自行操作的装置。",
+        "design": "连接察里格勒大道两侧的人行天桥可直达建筑，展厅内的各实验台适合分组停留。",
+        "observation": "选一件视觉装置，从两个角度观察同一个效果。",
+        "culture": "带孩子时各选一项装置，轮流解释观察到了什么。",
+        "hours": "周二至周日 10:00–18:30，17:30 停止入场。周一闭馆。",
+        "price": "常设展售票入场，入场手环另有押金。成人、学生和家庭票见馆方价目表。",
+        "transport": "前往索菲亚科技园站，从察里格勒大道的人行天桥进入 Experimentarium。中心地址为大道 111B 号。",
+        "tips": "至少留一小时，同行者可以先选共同感兴趣的一组实验。",
+        "rules": "12 岁以下儿童须由成人陪同。先看操作说明再动手。",
+        "photo": "从展厅步道取景，把互动装置和周围空间拍在一起，给其他访客留出通道。",
+        "stay": "准备串联伊兹格雷夫一带场馆，可选季米特洛夫地铁站附近住宿。",
+        "duration": "1–2 小时",
+        "route": [
+          "在接待处领取入场手环",
+          "从光影或视觉实验开始",
+          "挑一个现象重复操作，再交还手环"
+        ],
+        "faq": [
+          [
+            "能在 18:00 买票吗？",
+            "馆方最晚 17:30 放行和售票。想从容体验，建议再早一些。"
+          ],
+          [
+            "手环如何使用？",
+            "付款和交押金后领取，离开时归还。"
+          ],
+          [
+            "从大道另一侧过来怎样走？",
+            "走跨越察里格勒大道的人行天桥，天桥可直达建筑。"
+          ],
+          [
+            "带 10 岁孩子可以让他单独进吗？",
+            "不可以。12 岁以下需要成人陪同。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "TechnoMagicLand",
+        "kind": "Interactive science centre",
+        "tagline": "Try light, shadows and optical illusions at Sofia Tech Park",
+        "intro": "Pick one optical or light experiment, make a prediction, then change a condition and see what happens.",
+        "operator": "The TechnoMagicLand team operates the exhibition in Sofia Tech Park’s Experimentarium.",
+        "history": "The centre turns principles of physics and technology into exhibits visitors can operate themselves.",
+        "design": "A pedestrian bridge over Tsarigradsko Shose leads to the building. Inside, separate stations give groups room to stop and experiment.",
+        "observation": "Try observing one optical exhibit from two different angles.",
+        "culture": "With children, let each person choose an exhibit and describe what they noticed.",
+        "hours": "Tue–Sun 10:00–18:30, last admission 17:30. Closed Monday.",
+        "price": "The permanent exhibition is ticketed and uses a wristband deposit. See the operator’s tariff for adult, student and family options.",
+        "transport": "Travel to the Sofia Tech Park stop and use the pedestrian bridge over Tsarigradsko Shose to the Experimentarium at number 111B.",
+        "tips": "Allow at least an hour and choose a group of experiments everyone wants to try.",
+        "rules": "Children under 12 must have an adult with them. Read the instructions before operating each exhibit.",
+        "photo": "From the aisle, frame an interactive station with its surroundings and leave space for other visitors to pass.",
+        "stay": "Stay near G. M. Dimitrov metro if you are visiting several attractions around Izgrev.",
+        "duration": "1–2 hours",
+        "route": [
+          "Pick up a wristband at reception",
+          "Start with an optics or light experiment",
+          "Repeat one experiment before returning the wristband"
+        ],
+        "faq": [
+          [
+            "Can I buy a ticket at 18:00?",
+            "No. Admission and sales end at 17:30. Arrive earlier to give yourself time with the exhibits."
+          ],
+          [
+            "How does the wristband work?",
+            "Collect it after paying admission and the deposit. Return it when you leave."
+          ],
+          [
+            "How do I arrive from across the boulevard?",
+            "Use the pedestrian bridge over Tsarigradsko Shose. It leads into the building."
+          ],
+          [
+            "Can a ten-year-old visit alone?",
+            "Children under 12 need an adult companion."
+          ]
+        ]
+      },
+      "bg": {
+        "name": "ТехноМеджикЛенд",
+        "kind": "Интерактивен научен център",
+        "tagline": "Светлина, сенки и оптични илюзии в София Тех Парк",
+        "intro": "Изберете опит със светлина или зрителна илюзия, направете предположение и променете едно условие, за да видите резултата.",
+        "operator": "Екипът на ТехноМеджикЛенд управлява експозицията в сградата „Експериментариум“ на София Тех Парк.",
+        "history": "Центърът превръща принципи на физиката и технологиите в експонати, с които посетителите могат да работят.",
+        "design": "Пешеходният мост над „Цариградско шосе“ води към сградата. Вътре отделните станции дават място за групови опити.",
+        "observation": "Наблюдавайте един оптичен експонат от два различни ъгъла.",
+        "culture": "С деца нека всеки избере експонат и опише какво е забелязал.",
+        "hours": "Вторник–неделя 10:00–18:30 ч., последен вход 17:30 ч. Понеделник е почивен.",
+        "price": "За постоянната експозиция има билет и депозит за гривна. Вижте ценоразписа за възрастни, учащи и семейства.",
+        "transport": "Слезте на спирка „София Тех Парк“ и използвайте пешеходния мост над бул. „Цариградско шосе“ до „Експериментариум“ на номер 111Б.",
+        "tips": "Отделете поне час и изберете група опити, интересна за всички.",
+        "rules": "Децата под 12 г. трябва да са с възрастен. Прочетете указанията на експоната, преди да го използвате.",
+        "photo": "От пътеката включете в кадъра станцията и пространството около нея. Оставете място за преминаване.",
+        "stay": "Районът на метростанция „Г. М. Димитров“ е удобна база за няколко обекта около „Изгрев“.",
+        "duration": "1–2 часа",
+        "route": [
+          "Вземете гривна от рецепцията",
+          "Започнете с опит по оптика или светлина",
+          "Повторете един опит, преди да върнете гривната"
+        ],
+        "faq": [
+          [
+            "Мога ли да купя билет в 18:00 ч.?",
+            "Не. Входът и продажбата приключват в 17:30 ч. Пристигнете по-рано за повече време в залата."
+          ],
+          [
+            "Как се използва гривната?",
+            "Вземете я след плащане на входа и депозита. Върнете я на излизане."
+          ],
+          [
+            "Как да стигна от другата страна на булеварда?",
+            "Използвайте пешеходния мост над „Цариградско шосе“. Той води в сградата."
+          ],
+          [
+            "Може ли десетгодишно дете да влезе само?",
+            "Децата под 12 г. трябва да са с възрастен придружител."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "kvadrat-500",
+    "address": "ул. „19 февруари“ 1, пл. „Св. Александър Невски“, 1000",
+    "source": "https://nationalgallery.bg/visiting/kvadrat-500/",
+    "image": {
+      "path": "/nearby/kvadrat-500.jpg",
+      "credit": "Национална галерия",
+      "source": "https://nationalgallery.bg/visiting/kvadrat-500/"
+    },
+    "copy": {
+      "zh": {
+        "name": "Kvadrat 500 国家美术馆",
+        "kind": "美术馆",
+        "tagline": "在旧国家印刷厂的展厅里看保加利亚与世界艺术",
+        "intro": "从鹰桥走向亚历山大·涅夫斯基广场，把一段市中心步行接进美术馆。首次参观可从保加利亚馆藏开始。",
+        "operator": "Kvadrat 500 由保加利亚国家美术馆管理。",
+        "history": "美术馆于 2015 年开放。建筑群包括 19 世纪 80 年代建成的原国家印刷厂，后来改作美术展馆。",
+        "design": "面向广场的历史建筑采用新古典主义设计。馆内有四层展区，保加利亚和外国绘画、雕塑分布在多间展厅。",
+        "observation": "挑两件不同时期的作品对照题材或构图，再读说明牌。",
+        "culture": "保加利亚艺术和跨地区收藏可以分两段看，各选几件想细读的作品。",
+        "hours": "周二至周日 10:00–18:00，售票至 17:30。周一及馆方所列节假日闭馆。",
+        "price": "个人普通票 10 欧元，周四 2 欧元。优惠、联票及另售的沉浸式展览见官网。",
+        "transport": "由鹰桥朝索菲亚大学方向步行，再到亚历山大·涅夫斯基广场。从二月十九日街 1 号进入常设展。",
+        "tips": "时间较短就集中看两组展厅。",
+        "rules": "入馆后按展厅标识拍照。沉浸式体验另有地址与门票。",
+        "photo": "从广场侧的人行空间拍旧印刷厂外立面。",
+        "stay": "住索菲亚大学或大教堂广场附近，适合把鹰桥和美术馆安排在同一天。",
+        "duration": "1.5–2 小时",
+        "route": [
+          "先在售票处看展厅分布",
+          "选择一组保加利亚艺术展厅",
+          "按兴趣再选一组欧洲或其他地区藏品"
+        ],
+        "faq": [
+          [
+            "从哪个门进入常设展？",
+            "到二月十九日街 1 号，即亚历山大·涅夫斯基广场一侧。"
+          ],
+          [
+            "周四门票是多少？",
+            "国家美术馆公布周四一般入场票 2 欧元。"
+          ],
+          [
+            "可以买联票吗？",
+            "可以。馆方提供与宫殿分馆或基督教艺术博物馆组合的联票。"
+          ],
+          [
+            "沉浸式展览和常设展入口相同吗？",
+            "沉浸式展览列在瓦西尔·列夫斯基大道 95 号，票价另列。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Kvadrat 500 National Gallery",
+        "kind": "Art museum",
+        "tagline": "Bulgarian and world art in a former State Printing House",
+        "intro": "Walk from Eagles’ Bridge towards Alexander Nevsky Square and finish inside the gallery. Start with the Bulgarian collections on a first visit.",
+        "operator": "Kvadrat 500 is operated by Bulgaria’s National Gallery.",
+        "history": "The gallery opened in 2015. Its complex includes the former State Printing House, built in the 1880s and later adapted for exhibitions.",
+        "design": "The square-facing historic building is Neoclassical. Inside, the collection spans four levels of Bulgarian and international paintings and sculpture.",
+        "observation": "Compare the subject or composition of two works from different periods before reading their labels.",
+        "culture": "Treat Bulgarian art and the international collections as two separate stops and pick a few works to spend time with in each.",
+        "hours": "Tue–Sun 10:00–18:00. Ticket desk closes 17:30. Closed Mondays and holidays listed by the gallery.",
+        "price": "Standard individual admission €10, Thursday admission €2. See the gallery for concessions, combined tickets and separately priced immersive exhibitions.",
+        "transport": "From Eagles’ Bridge, walk towards Sofia University and then Alexander Nevsky Square. Use 1 19th February Street for the permanent galleries.",
+        "tips": "If time is limited, concentrate on two groups of rooms.",
+        "rules": "Follow gallery signs for photography. The immersive exhibition has its own address and admission.",
+        "photo": "From the square-side pavement, photograph the former printing house façade.",
+        "stay": "Stay near Sofia University or the cathedral square to walk between the bridge and gallery in one day.",
+        "duration": "1½–2 hours",
+        "route": [
+          "Check the gallery layout at the ticket desk",
+          "Choose a group of Bulgarian art rooms",
+          "Finish with a group of European or other international works"
+        ],
+        "faq": [
+          [
+            "Which entrance serves the permanent galleries?",
+            "Use 1 19th February Street, on the Alexander Nevsky Square side."
+          ],
+          [
+            "What does Thursday admission cost?",
+            "The National Gallery lists €2 for Thursday admission."
+          ],
+          [
+            "Can I buy a combined ticket?",
+            "Yes. The gallery sells combinations with the Palace branch or the Museum of Christian Art."
+          ],
+          [
+            "Does the immersive exhibition use the same entrance?",
+            "It is listed at 95 Vasil Levski Boulevard, with a separate price."
+          ]
+        ]
+      },
+      "bg": {
+        "name": "Национална галерия „Квадрат 500“",
+        "kind": "Художествен музей",
+        "tagline": "Българско и световно изкуство в бившата Държавна печатница",
+        "intro": "От Орлов мост тръгнете към площад „Св. Александър Невски“ и завършете разходката в галерията. При първо посещение започнете с българската колекция.",
+        "operator": "„Квадрат 500“ се управлява от Националната галерия.",
+        "history": "Галерията отваря през 2015 г. Комплексът включва бившата Държавна печатница, построена през 80-те години на XIX век и по-късно приспособена за изложби.",
+        "design": "Историческата сграда откъм площада е в неокласически стил. Българска и чуждестранна живопис и скулптура са разположени на четири нива.",
+        "observation": "Сравнете сюжета или композицията на две творби от различни периоди, преди да прочетете табелките.",
+        "culture": "Разгледайте българската и международната колекция като две отделни спирки. Във всяка изберете няколко творби за по-дълъг поглед.",
+        "hours": "Вторник–неделя 10:00–18:00 ч. Касата затваря в 17:30 ч. Почивни са понеделник и обявените празнични дни.",
+        "price": "Редовен индивидуален билет 10 €, в четвъртък 2 €. Галерията публикува намаления, комбинирани билети и отделни цени за потапящата изложба.",
+        "transport": "От Орлов мост минете покрай Софийския университет към площада. Входът за постоянната експозиция е на ул. „19 февруари“ 1.",
+        "tips": "Ако времето е ограничено, подберете две групи зали.",
+        "rules": "Следвайте указанията за снимане. Потапящата изложба има отделен адрес и входен билет.",
+        "photo": "Снимайте фасадата на бившата печатница от тротоара откъм площада.",
+        "stay": "Около Софийския университет или площада пред храма можете да съчетаете моста и галерията пеша за един ден.",
+        "duration": "Час и половина до два",
+        "route": [
+          "Проверете разпределението на залите на касата",
+          "Изберете група зали с българско изкуство",
+          "Завършете с европейска или друга международна колекция"
+        ],
+        "faq": [
+          [
+            "Къде е входът за постоянната експозиция?",
+            "На ул. „19 февруари“ 1, откъм площад „Св. Александър Невски“."
+          ],
+          [
+            "Колко струва входът в четвъртък?",
+            "Националната галерия посочва цена от 2 € за четвъртък."
+          ],
+          [
+            "Има ли комбиниран билет?",
+            "Да. Галерията предлага варианти с Двореца или Музея на християнското изкуство."
+          ],
+          [
+            "От същия вход ли е потапящата изложба?",
+            "Тя е обявена на бул. „Васил Левски“ 95 с отделна цена."
+          ]
+        ]
+      }
+    }
   }
 ];

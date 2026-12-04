@@ -28,7 +28,7 @@ export type Place = {
   address: string;
   mapQuery?: string;
   source: string;
-  rating: { value: number; count: number; source: string; publisher: string; date?: string };
+  rating?: { value: number; count: number; source: string; publisher: string; date?: string };
   image?: { path: string; credit: string; source: string };
   copy: Record<PublishedLocale, Translation>;
 };

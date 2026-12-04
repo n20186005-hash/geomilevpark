@@ -58,7 +58,7 @@ export default async function PlacePage({ params }: Props) {
   const map = placeMap(place);
   const { rating } = place;
   const numberFormat = new Intl.NumberFormat(locale);
-  const ratingText = `${numberFormat.format(rating.value)}/5 (${numberFormat.format(rating.count)})`;
+  const ratingText = rating ? `${numberFormat.format(rating.value)}/5 (${numberFormat.format(rating.count)})` : undefined;
   const facts = [
     [labels.kind, copy.kind],
     [labels.destination, labels.city],
@@ -94,7 +94,7 @@ export default async function PlacePage({ params }: Props) {
           <h1 className="font-display text-4xl sm:text-5xl font-semibold">{copy.name}</h1>
           <p className="mt-4 text-lg">{copy.tagline}</p>
           <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
-            <a href="#visitor-reviews" className="underline">{labels.reviews} · {ratingText}</a>
+            <a href="#visitor-reviews" className="underline">{ratingText ? `${labels.reviews} · ${ratingText}` : labels.reviews}</a>
             <span>{copy.hours}</span>
             <a href={map} className="underline">{labels.openMap(copy.name)}</a>
           </div>
@@ -150,11 +150,15 @@ export default async function PlacePage({ params }: Props) {
         <Section title={labels.stay}><p>{copy.stay}</p></Section>
         <div id="visitor-reviews" className="scroll-mt-20">
           <Section title={labels.reviews}>
-            <p className="font-semibold">{ratingText}</p>
-            <p className="my-2 text-sm">
-              {labels.ratingFrom} <a href={rating.source} className="underline">{rating.publisher}</a>
-              {rating.date && <> · <time dateTime={rating.date}>{rating.date}</time></>}
-            </p>
+            {rating && (
+              <>
+                <p className="font-semibold">{ratingText}</p>
+                <p className="my-2 text-sm">
+                  {labels.ratingFrom} <a href={rating.source} className="underline">{rating.publisher}</a>
+                  {rating.date && <> · <time dateTime={rating.date}>{rating.date}</time></>}
+                </p>
+              </>
+            )}
             <a href={map} className="underline">{labels.openReviews}</a>
           </Section>
         </div>
