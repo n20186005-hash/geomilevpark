@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next';
 import { routing } from '@/i18n/routing';
-import { SITE_URL } from '@/lib/seo';
+import { nearbyPath, places } from '@/lib/nearby';
+import { SITE_URL, buildAlternates } from '@/lib/seo';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = SITE_URL;
@@ -11,14 +12,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '',
     '/privacy-policy',
     '/terms-of-service',
-    '/cookie-settings'
+    '/cookie-settings',
+    nearbyPath(),
+    ...places.map(({ slug }) => nearbyPath(slug)),
   ];
 
   for (const locale of routing.locales) {
     for (const page of pages) {
       entries.push({
         url: `${baseUrl}/${locale}${page}`,
-        lastModified: new Date(),
+        alternates: { languages: buildAlternates(locale, page).languages },
         changeFrequency: 'weekly',
         priority: page === '' ? 1 : 0.5,
       });

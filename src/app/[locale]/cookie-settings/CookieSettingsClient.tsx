@@ -62,6 +62,7 @@ export default function CookieSettingsClient() {
   useEffect(() => {
     try {
       const prefs = JSON.parse(localStorage.getItem('cookiePrefs') || '{}');
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- Read browser-only preferences after hydration.
       if (prefs.analytics) setAnalytics(true);
       if (prefs.marketing) setMarketing(true);
     } catch {}

@@ -1,6 +1,9 @@
 import { setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
 import { buildAlternates } from '@/lib/seo';
+import Link from 'next/link';
+import { localCopy, nearbyPath, places } from '@/lib/nearby';
+import type { PublishedLocale } from '@/lib/seo';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import TableOfContents from '@/components/TableOfContents';
@@ -37,6 +40,7 @@ export default async function HomePage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
+  const nearby = localCopy(locale);
 
   return (
     <>
@@ -54,6 +58,25 @@ export default async function HomePage({
         <Gallery />
         <Reviews />
         <FAQSection />
+        <section className="section-padding" aria-labelledby="nearby-heading">
+          <div className="max-w-5xl mx-auto">
+            <h2 id="nearby-heading" className="font-display text-3xl sm:text-4xl font-semibold mb-4 text-center">{nearby.directory}</h2>
+            <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-6">
+              {places.map((place) => (
+                <li key={place.slug}>
+                  <Link
+                    href={`/${locale}${nearbyPath(place.slug)}`}
+                    className="block h-full rounded-2xl px-5 py-4 font-medium hover:underline"
+                    style={{ background: 'var(--bg-tertiary)', border: '1px solid var(--border-color)' }}
+                  >
+                    {place.copy[locale as PublishedLocale].name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <p className="text-center"><Link href={`/${locale}${nearbyPath()}`} className="underline">{nearby.next}</Link></p>
+          </div>
+        </section>
         <RelatedParks />
         <MapEmbed />
       </main>

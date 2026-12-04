@@ -8,6 +8,7 @@ export default function ThemeToggle() {
   useEffect(() => {
     const saved = localStorage.getItem('theme');
     if (saved === 'dark') {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- Read the browser-only theme after hydration.
       setDark(true);
       document.documentElement.setAttribute('data-theme', 'dark');
     }
