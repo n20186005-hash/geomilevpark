@@ -1980,5 +1980,281 @@ export const places: Place[] = [
         ]
       }
     }
+  },
+  {
+    "slug": "national-ethnographic-museum",
+    "address": "пл. „Княз Александър I“ 1, 1000",
+    "source": "https://nembg.com/visit/",
+    "image": {
+      "path": "/nearby/national-ethnographic-museum.jpg",
+      "credit": "Национален етнографски музей – БАН",
+      "source": "https://nembg.com/visit/"
+    },
+    "copy": {
+      "zh": {
+        "name": "保加利亚国家民族志博物馆",
+        "kind": "民族志博物馆",
+        "tagline": "在旧王宫东北翼看服饰、工艺与日常生活",
+        "intro": "走入王宫东北翼，先看当期展览，再找一件熟悉的日常用品，比较它在不同地区如何制作与使用。",
+        "operator": "博物馆隶属保加利亚科学院民族学与民俗学研究所，由馆方运营展览和导览。",
+        "history": "旧王宫东北翼在 1894 至 1896 年间扩建，曾容纳王室居所。1953 年，旧王宫分配给民族志博物馆和国家美术馆。",
+        "design": "站在广场辨认东北翼，再进入原王室居所，看看旧房间如何转为讲述民间生活的展厅。",
+        "observation": "在当期展览中选一件服饰或器物，读清材料、使用场景和地区。",
+        "culture": "留意一件用品上的磨损、修补或装饰，结合展签想象它在日常生活中的位置。",
+        "hours": "周二至周日 10:00–18:00，售票至 17:30。",
+        "price": "成人 5 欧元，学生及退休人士 2.50 欧元，家庭票 7.50 欧元。每月最后一个周四免费。",
+        "transport": "从鹰桥经索菲亚大学走到亚历山大一世广场 1 号。到旧王宫找民族志博物馆的入口标识。",
+        "tips": "临时展览轮换，入馆先看当日展览安排。",
+        "rules": "和王宫美术馆分开购票。人工讲解需要提前预约。",
+        "photo": "在广场人行区域拍东北翼与中央建筑的关系。",
+        "stay": "住市立花园附近，便于把民族志博物馆与王宫美术馆安排在同一天。",
+        "duration": "45–75 分钟",
+        "route": [
+          "从东北翼的博物馆入口进馆",
+          "选一组服饰或日常器物仔细看",
+          "回到广场比较东北翼与王宫中央立面"
+        ],
+        "faq": [
+          [
+            "哪一天免费？",
+            "每月最后一个周四免费参观展览。"
+          ],
+          [
+            "有英语语音导览吗？",
+            "有。保加利亚语或英语语音导览 3 欧元。"
+          ],
+          [
+            "怎么买家庭票？",
+            "馆方列出 7.50 欧元家庭票，可在购票前核对适用人数。"
+          ],
+          [
+            "最迟几点买票？",
+            "17:30 停止售票，展厅 18:00 关闭。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "National Ethnographic Museum",
+        "kind": "Ethnographic museum",
+        "tagline": "Dress, craft and everyday life in the former palace",
+        "intro": "Enter the northeastern wing and look for one familiar household object in the current show. See how people made and used it in different regions.",
+        "operator": "The museum is part of the Bulgarian Academy of Sciences Institute of Ethnology and Folklore Studies. The museum runs exhibitions and tours.",
+        "history": "Built from 1894 to 1896, the northeastern wing once housed the royal family. In 1953, the palace was assigned to the ethnographic museum and National Gallery.",
+        "design": "Identify the northeastern wing from the square, then see how former royal rooms now display objects from everyday life.",
+        "observation": "Choose a garment or tool and read the label for its material, region and use.",
+        "culture": "Look for wear, a repair or a decorative detail, and use the label to picture where the object fitted into daily life.",
+        "hours": "Tue–Sun 10:00–18:00. Ticket sales end at 17:30.",
+        "price": "Adults €5, students and pensioners €2.50, family ticket €7.50. Free on the last Thursday of each month.",
+        "transport": "From Eagles’ Bridge, walk via Sofia University to 1 Knyaz Alexander I Square. Find the Ethnographic Museum entrance signs at the former palace.",
+        "tips": "Check the current exhibition plan when you arrive.",
+        "rules": "Buy admission separately from the Palace art gallery. Book a guided tour in advance.",
+        "photo": "From the pedestrian area, frame the northeastern wing together with the central building.",
+        "stay": "Stay near the City Garden to combine the ethnographic museum and Palace art gallery in one day.",
+        "duration": "45–75 minutes",
+        "route": [
+          "Enter at the museum in the northeastern wing",
+          "Choose a group of garments or household objects to look at closely",
+          "Return to the square to compare the wing and central façade"
+        ],
+        "faq": [
+          [
+            "When is admission free?",
+            "Exhibitions are free on the last Thursday of the month."
+          ],
+          [
+            "Is there an English audio guide?",
+            "Yes. The Bulgarian or English audio guide costs €3."
+          ],
+          [
+            "Can we buy a family ticket?",
+            "The museum lists a €7.50 family ticket. Check the group size when buying it."
+          ],
+          [
+            "When do ticket sales end?",
+            "Sales end at 17:30. The exhibition closes at 18:00."
+          ]
+        ]
+      },
+      "bg": {
+        "name": "Национален етнографски музей",
+        "kind": "Етнографски музей",
+        "tagline": "Облекло, занаяти и всекидневие в бившия дворец",
+        "intro": "Влезте в североизточното крило и потърсете позната вещ в текущата изложба. Вижте как се изработва и използва в различни райони.",
+        "operator": "Музеят е част от Института за етнология и фолклористика при БАН и организира изложби и беседи.",
+        "history": "Североизточното крило е построено между 1894 и 1896 г. за царското семейство. През 1953 г. дворецът е предоставен на Етнографския музей и Националната галерия.",
+        "design": "Открийте североизточното крило откъм площада, а вътре вижте как бившите дворцови стаи показват предмети от всекидневието.",
+        "observation": "Изберете дреха или инструмент и прочетете за материала, района и употребата.",
+        "culture": "Потърсете следа от износване, поправка или украса и свържете детайла с надписа за всекидневната употреба.",
+        "hours": "Вторник–неделя 10:00–18:00 ч. Билети се издават до 17:30 ч.",
+        "price": "Възрастни 5 €, учащи и пенсионери 2,50 €, семеен билет 7,50 €. Входът е свободен в последния четвъртък на месеца.",
+        "transport": "От Орлов мост минете покрай Софийския университет до пл. „Княз Александър I“ 1. При бившия дворец потърсете входа на Етнографския музей.",
+        "tips": "При пристигане проверете кои изложби са отворени.",
+        "rules": "Входът за художествената галерия е отделен. За беседа запишете час предварително.",
+        "photo": "От пешеходната част снимайте североизточното крило заедно с централната сграда.",
+        "stay": "Около Градската градина можете да съчетаете Етнографския музей и галерията в Двореца.",
+        "duration": "45–75 минути",
+        "route": [
+          "Влезте откъм музея в североизточното крило",
+          "Разгледайте отблизо група облекла или всекидневни предмети",
+          "На площада сравнете крилото с централната фасада"
+        ],
+        "faq": [
+          [
+            "Кога входът е свободен?",
+            "Изложбите са безплатни в последния четвъртък на месеца."
+          ],
+          [
+            "Има ли аудиогид на английски?",
+            "Да. Аудиогидът на български или английски струва 3 €."
+          ],
+          [
+            "Има ли семеен билет?",
+            "Музеят обявява семеен билет за 7,50 €. Проверете за колко души важи при покупка."
+          ],
+          [
+            "Докога се продават билети?",
+            "Билетите се издават до 17:30 ч., а изложбите затварят в 18:00 ч."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "national-archaeological-museum",
+    "address": "ул. „Съборна“ 2, 1000",
+    "source": "https://naim.bg/en/content/category/300/80/",
+    "image": {
+      "path": "/nearby/national-archaeological-museum.jpg",
+      "credit": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Archaeological_Museum_Sofia_interior.jpg"
+    },
+    "copy": {
+      "zh": {
+        "name": "保加利亚国家考古博物馆",
+        "kind": "考古博物馆",
+        "tagline": "从十五世纪旧建筑走进史前与色雷斯展厅",
+        "intro": "在萨博尔纳街进馆，先看高阔的中央展厅，再选史前或珍宝主题细读，便于把器物放回出土地和年代。",
+        "operator": "博物馆由保加利亚科学院国家考古研究所与博物馆运营。",
+        "history": "展览从史前时期延伸至中世纪。建筑原为十五世纪的布尤克清真寺，如今是索菲亚市中心的考古展馆。",
+        "design": "进中央展厅先看穹顶和开阔的室内空间，再沿周边展柜观察旧建筑尺度与陈列的关系。",
+        "observation": "在珍宝展找一件金属器，先看轮廓和纹饰，再读展签上的发现地点与用途。",
+        "culture": "试着比较两件相隔数百年的同类器物。把材质、制作方式与发现地点一起看，更容易理清时代脉络。",
+        "hours": "5–10 月每天 10:00–18:00；11 月至次年 4 月周二至周日 10:00–17:00。关馆前半小时停止入场。12 月 24 日和 31 日至 14:00，12 月 25 日及 1 月 1 日闭馆。",
+        "price": "成人 6 欧元，学生 1.50 欧元。一位家长带 16 岁及以下儿童为 6 欧元，两位家长为 8 欧元。每月最后一个周日免费。",
+        "transport": "从鹰桥经索菲亚大学往市中心走，横过亚历山大一世广场附近后，找萨博尔纳街 2 号的考古博物馆入口。",
+        "tips": "一小时内可以选两个展区，给珍宝展留出读标签的时间。",
+        "rules": "如需英语人工讲解或移动语音导览，到售票处查看购买方式。拍照遵循馆内标识。",
+        "photo": "中央展厅取景时把穹顶和部分展柜一起拍入，站在通道边缘给行人留路。",
+        "stay": "住塞尔迪卡站或市立花园一带，适合将考古博物馆与旧王宫场馆串联。",
+        "duration": "1–1.5 小时",
+        "route": [
+          "进中央展厅先看建筑空间",
+          "选史前展或珍宝展中的一条线深入看",
+          "回中央展厅读一件不同时代的作品作对照"
+        ],
+        "faq": [
+          [
+            "冬季周一能去吗？",
+            "11 月至次年 4 月周一闭馆，5–10 月每天开放。"
+          ],
+          [
+            "什么时候免费？",
+            "每月最后一个周日所有游客免费。每月第二个周四是退休人士免费日。"
+          ],
+          [
+            "英文语音导览多少钱？",
+            "馆方列出的英语或保加利亚语移动导览为 3 欧元，英文人工讲解为 20 欧元。"
+          ],
+          [
+            "闭馆前多久停止入场？",
+            "闭馆前半小时停止入场，冬季通常最晚 16:30，夏季通常最晚 17:30。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "National Archaeological Museum",
+        "kind": "Archaeology museum",
+        "tagline": "Prehistory and Thracian treasures in a fifteenth-century building",
+        "intro": "Enter from Saborna Street, look up in the central hall, then choose prehistory or the Treasury and read the findspots and dates.",
+        "operator": "The National Archaeological Institute with Museum at the Bulgarian Academy of Sciences runs the museum.",
+        "history": "The galleries span prehistory to the Middle Ages. The building was originally Sofia’s fifteenth-century Buyuk Mosque.",
+        "design": "Notice the domes over the central hall, then compare the scale of the former mosque with the displays around its perimeter.",
+        "observation": "Choose one metal object in the Treasury. Look at the shape and decoration before reading where it was found and how it was used.",
+        "culture": "Pick two related objects from different centuries and compare the material, workmanship and archaeological context.",
+        "hours": "May–Oct daily 10:00–18:00. Nov–Apr Tue–Sun 10:00–17:00. Last admission 30 minutes before closing. Dec 24 and 31 close at 14:00. Closed Dec 25 and Jan 1.",
+        "price": "Adults €6, students €1.50. One parent with children up to 16: €6. Two parents with children up to 16: €8. Free on the last Sunday of the month.",
+        "transport": "From Eagles’ Bridge walk past Sofia University into the centre, then find the museum at 2 Saborna Street near Knyaz Alexander I Square.",
+        "tips": "With an hour, choose two areas and leave enough time for Treasury labels.",
+        "rules": "Ask the ticket desk for an English tour or mobile audio guide. Follow photography signs.",
+        "photo": "Frame one of the central hall domes above the display cases and keep to the side of the aisle.",
+        "stay": "Stay near Serdika or the City Garden to combine the museum with the former palace on foot.",
+        "duration": "1–1½ hours",
+        "route": [
+          "Start in the central hall for a view of the building",
+          "Spend time in prehistory or the Treasury",
+          "Return to the central hall to compare an object from another period"
+        ],
+        "faq": [
+          [
+            "Can I visit on a winter Monday?",
+            "The museum closes on Mondays from November to April. From May to October it opens daily."
+          ],
+          [
+            "When is entry free?",
+            "The last Sunday of each month is free for everyone. The second Thursday is free for pensioners."
+          ],
+          [
+            "How much does the English guide cost?",
+            "The English or Bulgarian mobile guide costs €3. A guided tour in English is €20."
+          ],
+          [
+            "When does last admission end?",
+            "Thirty minutes before closing, normally 16:30 in winter and 17:30 in summer."
+          ]
+        ]
+      },
+      "bg": {
+        "name": "Национален археологически музей",
+        "kind": "Археологически музей",
+        "tagline": "Праистория и тракийски съкровища в сграда от XV век",
+        "intro": "Влезте откъм ул. „Съборна“, погледнете нагоре в централната зала, после изберете Праисторията или Трезора и прочетете датировките.",
+        "operator": "Музеят се управлява от Националния археологически институт с музей при БАН.",
+        "history": "Експозицията обхваща времето от Праисторията до Средновековието. Сградата първоначално е Буюк джамия от XV век.",
+        "design": "Огледайте куполите над централната зала, после сравнете мащаба на сградата с витрините по стените.",
+        "observation": "В Трезора изберете метален предмет, огледайте формата и украсата и прочетете за находището и употребата му.",
+        "culture": "Съпоставете два сходни предмета от различни векове по материал, изработка и археологически контекст.",
+        "hours": "Май–октомври всеки ден 10:00–18:00 ч. Ноември–април вторник–неделя 10:00–17:00 ч. Последен вход 30 минути преди затваряне. На 24 и 31 декември до 14:00 ч. Затворено на 25 декември и 1 януари.",
+        "price": "Възрастни 6 €, учащи 1,50 €. Един родител с деца до 16 г.: 6 €. Двама родители с деца до 16 г.: 8 €. Последната неделя на месеца е безплатна.",
+        "transport": "От Орлов мост минете покрай Софийския университет към центъра. Входът е на ул. „Съборна“ 2 близо до пл. „Княз Александър I“.",
+        "tips": "Ако имате час, изберете две зони и оставете време за надписите в Трезора.",
+        "rules": "На касата попитайте за беседа на английски или мобилен гид. За снимане следвайте указанията.",
+        "photo": "В централната зала включете купол над витрините и застанете встрани от прохода.",
+        "stay": "Около „Сердика“ или Градската градина можете да съчетаете музея с бившия дворец пеша.",
+        "duration": "Час до час и половина",
+        "route": [
+          "Започнете от централната зала и огледайте сградата",
+          "Разгледайте подробно Праисторията или Трезора",
+          "Върнете се в централната зала и сравнете предмет от друга епоха"
+        ],
+        "faq": [
+          [
+            "Мога ли да отида в понеделник през зимата?",
+            "От ноември до април понеделник е почивен. От май до октомври музеят работи всеки ден."
+          ],
+          [
+            "Кога входът е свободен?",
+            "Последната неделя на месеца за всички. Вторият четвъртък на месеца е безплатен за пенсионери."
+          ],
+          [
+            "Колко струва гид на английски?",
+            "Мобилен гид на български или английски струва 3 €, а беседа на английски – 20 €."
+          ],
+          [
+            "Кога е последният вход?",
+            "Половин час преди затваряне: обичайно 16:30 ч. през зимния график и 17:30 ч. през летния."
+          ]
+        ]
+      }
+    }
   }
 ];
