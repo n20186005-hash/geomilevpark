@@ -2256,5 +2256,281 @@ export const places: Place[] = [
         ]
       }
     }
+  },
+  {
+    "slug": "sofia-regional-history-museum",
+    "address": "пл. „Бански“ 1, 1000",
+    "source": "https://www.sofiahistorymuseum.bg/en/chain-offices/central-mineral-bath",
+    "image": {
+      "path": "/nearby/sofia-regional-history-museum.jpg",
+      "credit": "Регионален исторически музей – София",
+      "source": "https://www.sofiahistorymuseum.bg/en/chain-offices/central-mineral-bath"
+    },
+    "copy": {
+      "zh": {
+        "name": "索菲亚地区历史博物馆",
+        "kind": "城市历史博物馆",
+        "tagline": "从中央矿泉浴场走进索菲亚的城市历史",
+        "intro": "先在班斯基广场看浴场立面，再入馆读展品。把建筑过去的公共用途和馆内城市生活展放在一起看。",
+        "operator": "索菲亚地区历史博物馆管理班斯基广场主馆，并运营其他独立展点。",
+        "history": "中央矿泉浴场的大浴场于 1913 年开放，曾利用地下矿泉水为市民服务。修复后，建筑于 2015 年成为历史博物馆主馆。",
+        "design": "先看入口大拱门、交替色带和屋顶圆顶，再沿广场走几步，看立面两翼如何围绕入口展开。",
+        "observation": "选一件城市生活相关的展品，先读年代，再留意它对应的街区和用途。",
+        "culture": "从浴场如何服务市民出发，找一件能反映索菲亚日常生活变化的物件。",
+        "hours": "5 月至 10 月每天开放，11 月至次年 4 月周二至周日开放。均为 10:00–18:00，17:30 停止入场。",
+        "price": "成人 5 欧元，优惠票 2 欧元，家庭票 10 欧元。每月第一个周四免费。",
+        "transport": "从塞尔迪卡地铁站往班斯基广场走。主馆入口在班斯基广场 1 号，认准旧浴场正面的拱门。",
+        "tips": "把室内展安排在午后，再把广场和街区留给出馆后的短步行。",
+        "rules": "这里参观的是历史博物馆展厅。其他分馆的开放时间与票务按各自页面查看。",
+        "photo": "从广场侧斜拍拱门与圆顶，再退到人行区拍完整的条纹立面。",
+        "stay": "住宿选塞尔迪卡或市中心，适合把浴场主馆、考古遗址和市立花园串起来。",
+        "duration": "60–90 分钟",
+        "route": [
+          "先在广场看原浴场外立面",
+          "进馆选一段城市史细看",
+          "返回广场后，顺路走向塞尔迪卡古城遗址"
+        ],
+        "faq": [
+          [
+            "冬季周一开门吗？",
+            "11 月至次年 4 月周一闭馆。5 至 10 月每天开放。"
+          ],
+          [
+            "家庭票适用几人？",
+            "馆方家庭票适用于两名成人与最多三名未满 18 岁的儿童。"
+          ],
+          [
+            "最晚什么时候到？",
+            "17:30 停止入场。想看完一段常设展，建议至少提前一小时。"
+          ],
+          [
+            "哪天免费？",
+            "馆方公布每月第一个周四免费入场。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Regional History Museum – Sofia",
+        "kind": "City history museum",
+        "tagline": "From the Central Mineral Baths to the history of Sofia",
+        "intro": "Start on Banski Square with the former baths. Indoors, relate the building’s old civic function to displays about the city.",
+        "operator": "The Regional History Museum – Sofia runs the main building on Banski Square and other separately listed sites.",
+        "history": "The larger mineral bath opened in 1913, using water from springs below the building. After restoration, the building became the museum’s main home in 2015.",
+        "design": "Look for the large entrance arch, alternating bands and roof domes, then move across the square to see how the wings frame the entrance.",
+        "observation": "Choose an object linked to everyday life and read the label for its date, neighbourhood and use.",
+        "culture": "Start with the question of how the baths served the city. Look for one object that illustrates how daily life in Sofia changed.",
+        "hours": "May–October daily. November–April Tue–Sun. Hours are 10:00–18:00, last admission 17:30.",
+        "price": "Adults €5, concession €2, family ticket €10. Free on the first Thursday of the month.",
+        "transport": "Walk from Serdika metro to Banski Square. The main entrance is at number 1, under the arch of the former baths.",
+        "tips": "Save the square and neighbouring streets for a short walk after the indoor exhibition.",
+        "rules": "Your visit here is to the museum galleries. Check published opening and admission information separately for other museum locations.",
+        "photo": "Shoot the entrance and dome from an angled position in the square, then step back to frame the striped façade.",
+        "stay": "Around Serdika or central Sofia you can combine the baths, archaeological remains and City Garden on foot.",
+        "duration": "60–90 minutes",
+        "route": [
+          "Look at the former baths from the square",
+          "Go inside and focus on one period of city history",
+          "Return to the square and continue towards the Serdica ruins"
+        ],
+        "faq": [
+          [
+            "Does it open on a Monday in winter?",
+            "The main site closes Mondays from November through April and opens daily from May through October."
+          ],
+          [
+            "Who does the family ticket cover?",
+            "It covers two adults and up to three children under 18."
+          ],
+          [
+            "What time should I arrive?",
+            "Last admission is 17:30. Allow at least an hour if you want to see part of the permanent exhibition."
+          ],
+          [
+            "When is admission free?",
+            "The museum lists free admission on the first Thursday of each month."
+          ]
+        ]
+      },
+      "bg": {
+        "name": "Регионален исторически музей – София",
+        "kind": "Музей за историята на града",
+        "tagline": "От Централната минерална баня към историята на София",
+        "intro": "Започнете на площад „Бански“ с бившата минерална баня. В залите свържете обществената роля на сградата с историята на града.",
+        "operator": "Регионалният исторически музей – София управлява основната сграда на площад „Бански“ и други обекти с отделни условия за посещение.",
+        "history": "Голямата минерална баня отваря през 1913 г. и използва извори под сградата. След възстановяването си сградата става основен дом на музея през 2015 г.",
+        "design": "Огледайте голямата входна арка, редуващите се цветни ивици и куполите, после се отдалечете, за да видите крилата около входа.",
+        "observation": "Изберете предмет от всекидневието и вижте на етикета датата, квартала и предназначението му.",
+        "culture": "Тръгнете от въпроса как банята е служила на града и потърсете предмет, който показва промяна във всекидневието на софиянци.",
+        "hours": "Май–октомври всеки ден. Ноември–април вторник–неделя. Работно време 10:00–18:00 ч., последен вход 17:30 ч.",
+        "price": "Възрастни 5 €, намален билет 2 €, семеен билет 10 €. Свободен вход в първия четвъртък на месеца.",
+        "transport": "От метростанция „Сердика“ тръгнете към площад „Бански“. Главният вход е на номер 1 под арката на бившата баня.",
+        "tips": "Оставете площада и околните улици за кратка разходка след изложбата.",
+        "rules": "Тук се посещават музейните зали. За другите обекти проверете отделното публикувано работно време и билетите.",
+        "photo": "Снимайте входа и купола под ъгъл от площада, после се отдръпнете за общ кадър на фасадата.",
+        "stay": "Около „Сердика“ или центъра лесно ще съчетаете банята, археологическите останки и Градската градина пеша.",
+        "duration": "60–90 минути",
+        "route": [
+          "Огледайте фасадата от площада",
+          "Разгледайте един период от градската история в залите",
+          "Върнете се на площада и продължете към останките на Сердика"
+        ],
+        "faq": [
+          [
+            "Работи ли в понеделник през зимата?",
+            "От ноември до април понеделник е почивен. От май до октомври работи всеки ден."
+          ],
+          [
+            "За колко души е семейният билет?",
+            "За двама възрастни и до три деца под 18 г."
+          ],
+          [
+            "Кога най-късно да пристигна?",
+            "Последният вход е в 17:30 ч. За част от постоянната експозиция предвидете поне час."
+          ],
+          [
+            "Кога входът е свободен?",
+            "Музеят обявява свободен вход в първия четвъртък на всеки месец."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "sofia-city-art-gallery",
+    "address": "ул. „Ген. Гурко“ 1, вход откъм ул. „Княз Александър Батенберг“, 1000",
+    "source": "https://sghg.bg/en/contacts/",
+    "image": {
+      "path": "/nearby/sofia-city-art-gallery.jpg",
+      "credit": "Софийска градска художествена галерия",
+      "source": "https://sghg.bg/en/history/"
+    },
+    "copy": {
+      "zh": {
+        "name": "索菲亚市立美术馆",
+        "kind": "市立美术馆",
+        "tagline": "到市立花园旁看保加利亚艺术展",
+        "intro": "穿过市立花园，从巴滕贝格街一侧进馆。先看当期展览主题，再选一组想细看的作品。",
+        "operator": "主馆由索菲亚市立美术馆运营，负责城市艺术收藏、展览和公共活动。",
+        "history": "场馆位于昔日的市立娱乐场建筑中。1973 年该建筑交给美术馆，1977 年展览正式开放。",
+        "design": "建筑紧邻市立花园，花园一侧的公共空间与展厅之间很容易步行切换。入内后按当期布展线路看不同展厅。",
+        "observation": "先挑一幅绘画或一件雕塑，拉开距离看整体，再靠近读材料和年代。",
+        "culture": "比较同一主题在绘画、版画或摄影中的表现。展览轮换时，阅读入口的策展说明能帮助挑选参观顺序。",
+        "hours": "周二至周六 10:00–19:00，售票至 18:30；周日 11:00–18:00，售票至 17:30。周一休馆。",
+        "price": "成人 4 欧元，家庭票 7.50 欧元。每月第二和第四个周四免费。",
+        "transport": "从王宫广场往市立花园走。街址是古尔科将军街 1 号，实际入口在亚历山大·巴滕贝格亲王街一侧。",
+        "tips": "工作日傍晚适合把美术馆和广场安排在同一段步行里，入馆前留意售票截止时间。",
+        "rules": "临时展和演出按馆方日程安排。室内拍照遵循现场标识。",
+        "photo": "从花园一侧找开阔的人行位置，拍带有树木前景的美术馆外观。",
+        "stay": "住市立花园附近可步行连逛市立美术馆、考古博物馆与旧王宫。",
+        "duration": "45–90 分钟",
+        "route": [
+          "从巴滕贝格街入口看当期展览提示",
+          "选一组作品，先看整体布展再读展签",
+          "出馆进入市立花园，向旧王宫或国家剧院方向散步"
+        ],
+        "faq": [
+          [
+            "古尔科街是入口吗？",
+            "古尔科将军街 1 号是街址，访客从巴滕贝格亲王街一侧进场。"
+          ],
+          [
+            "每月哪两天免费？",
+            "每月第二和第四个周四。"
+          ],
+          [
+            "周日 17:45 还能买票吗？",
+            "周日售票到 17:30，展厅 18:00 关闭。"
+          ],
+          [
+            "家庭票包括哪些人？",
+            "适用于两名成人与最多三名未满 18 岁的儿童。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Sofia City Art Gallery",
+        "kind": "Municipal art gallery",
+        "tagline": "Bulgarian art beside the City Garden",
+        "intro": "Cross the City Garden and enter from Battenberg Street. Read the exhibition introduction and choose a group of works to explore in detail.",
+        "operator": "Sofia City Art Gallery runs the building, collections, exhibitions and public events.",
+        "history": "The gallery occupies the former City Casino building. The city assigned it to the gallery in 1973, and exhibitions opened in 1977.",
+        "design": "The building adjoins the City Garden, so the public paths make a short approach to the galleries. Inside, follow the route through the current exhibition.",
+        "observation": "Choose a painting or sculpture. See it from a distance first, then check the label for material and date.",
+        "culture": "Compare how painting, print or photography handles a subject. When exhibitions change, use the entrance text to decide which rooms to prioritise.",
+        "hours": "Tue–Sat 10:00–19:00, ticket sales end 18:30. Sun 11:00–18:00, ticket sales end 17:30. Closed Monday.",
+        "price": "Adults €4, family €7.50. Free on the second and fourth Thursday of the month.",
+        "transport": "From the former palace, walk to the City Garden. The address is 1 Gen. Gurko Street, with the entrance on the Knyaz Alexander Battenberg Street side.",
+        "tips": "On a weekday you can pair a late-afternoon visit with the nearby square. Keep the ticket deadline in mind.",
+        "rules": "Temporary exhibitions and performances follow the gallery calendar. Follow photography signs indoors.",
+        "photo": "From the garden-side pavement, use the trees to frame the building.",
+        "stay": "Stay around the City Garden to walk between the gallery, archaeology museum and former palace.",
+        "duration": "45–90 minutes",
+        "route": [
+          "Read the exhibition notice at the Battenberg Street entrance",
+          "Choose a group of works and read their labels after looking at the layout",
+          "Return to the City Garden and walk towards the palace or National Theatre"
+        ],
+        "faq": [
+          [
+            "Is the entrance on Gurko Street?",
+            "The postal address is 1 Gen. Gurko Street, but visitors enter from Knyaz Alexander Battenberg Street."
+          ],
+          [
+            "When is admission free?",
+            "On the second and fourth Thursday of the month."
+          ],
+          [
+            "Can I buy a ticket at 17:45 on Sunday?",
+            "No. Sunday ticket sales end at 17:30 and the gallery closes at 18:00."
+          ],
+          [
+            "Who does the family ticket cover?",
+            "Two adults and up to three children under 18."
+          ]
+        ]
+      },
+      "bg": {
+        "name": "Софийска градска художествена галерия",
+        "kind": "Градска художествена галерия",
+        "tagline": "Българско изкуство до Градската градина",
+        "intro": "Прекосете Градската градина и влезте откъм ул. „Княз Александър Батенберг“. Прочетете въведението към изложбата и изберете група творби за по-дълъг поглед.",
+        "operator": "Софийската градска художествена галерия управлява сградата, колекциите, изложбите и събитията.",
+        "history": "Галерията е в сградата на бившето Градско казино, предоставена през 1973 г. Експозицията е открита през 1977 г.",
+        "design": "Сградата е до Градската градина и алеите водят към входа. Вътре следвайте разпределението на текущата изложба.",
+        "observation": "Изберете картина или скулптура. Първо я погледнете отдалеч, после прочетете за материала и датата.",
+        "culture": "Сравнете как живописта, графиката или фотографията представят една тема. При смяна на изложбите използвайте уводния текст, за да изберете зали.",
+        "hours": "Вторник–събота 10:00–19:00 ч., билети до 18:30 ч. Неделя 11:00–18:00 ч., билети до 17:30 ч. Понеделник е почивен.",
+        "price": "Възрастни 4 €, семеен билет 7,50 €. Свободен вход във втория и четвъртия четвъртък на месеца.",
+        "transport": "От бившия дворец вървете към Градската градина. Адресът е ул. „Ген. Гурко“ 1, а входът е откъм ул. „Княз Александър Батенберг“.",
+        "tips": "В делничен ден можете да съчетаете посещението в късния следобед с разходка на площада. Съобразете се с края на продажбата на билети.",
+        "rules": "Изложбите и концертите следват календара на галерията. За снимки спазвайте обозначенията.",
+        "photo": "От широката пешеходна зона към градината включете дърветата като преден план на фасадата.",
+        "stay": "Около Градската градина ще стигнете пеша до галерията, Археологическия музей и Двореца.",
+        "duration": "45–90 минути",
+        "route": [
+          "Прочетете информацията за изложбата при входа откъм ул. „Княз Александър Батенберг“",
+          "Изберете група творби и прочетете надписите след общия оглед",
+          "Върнете се в Градската градина и продължете към Двореца или Народния театър"
+        ],
+        "faq": [
+          [
+            "Входът на ул. „Гурко“ ли е?",
+            "Адресът е ул. „Ген. Гурко“ 1, а входът за посетители е откъм ул. „Княз Александър Батенберг“."
+          ],
+          [
+            "Кога входът е безплатен?",
+            "Във втория и четвъртия четвъртък на месеца."
+          ],
+          [
+            "Мога ли да купя билет в 17:45 ч. в неделя?",
+            "Не. В неделя билети се продават до 17:30 ч., а галерията затваря в 18:00 ч."
+          ],
+          [
+            "За колко души е семейният билет?",
+            "За двама възрастни и до три деца под 18 г."
+          ]
+        ]
+      }
+    }
   }
 ];
