@@ -27,6 +27,7 @@ export type Place = {
   slug: string;
   address: string;
   mapQuery?: string;
+  operatorSource?: string;
   source: string;
   rating?: { value: number; count: number; source: string; publisher: string; date?: string };
   image?: { path: string; credit: string; source: string };

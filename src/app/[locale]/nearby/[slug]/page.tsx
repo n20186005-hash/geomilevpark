@@ -114,7 +114,12 @@ export default async function PlacePage({ params }: Props) {
             </figure>
           )}
         </header>
-        <Section title={labels.explore}><p>{copy.intro}</p></Section>
+        <Section title={labels.about(copy.name)}>
+          <p className="font-medium">{copy.operator}</p>
+          <p className="mt-3">{copy.intro}</p>
+          <p className="mt-3">{copy.kind} · {labels.city}</p>
+          {place.operatorSource && <a href={place.operatorSource} className="mt-3 inline-block underline">{labels.management}</a>}
+        </Section>
         <Section title={labels.tips}>
           <p>{copy.tips}</p>
           {localVisit && (
@@ -125,10 +130,6 @@ export default async function PlacePage({ params }: Props) {
           )}
         </Section>
         <Section title={labels.highlights}><p>{copy.observation}</p></Section>
-        <Section title={labels.about(copy.name)}>
-          <p className="font-medium">{copy.operator}</p>
-          <p className="mt-3">{copy.kind} · {labels.city}</p>
-        </Section>
         <Section title={labels.facts}>
           <table className="w-full table-fixed border-collapse text-left">
             <tbody>
