@@ -1,6 +1,8 @@
 import type { Place } from './nearby';
+import { akademikStadium } from './akademik-stadium';
 
 export const places: Place[] = [
+  akademikStadium,
   {
     "slug": "military-history-museum",
     "address": "ул. „Черковна“ 92, 1505",
