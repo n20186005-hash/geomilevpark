@@ -6,7 +6,7 @@ import Link from 'next/link';
 import { setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import { localCopy, nearbyPath, placeMap, places } from '@/lib/nearby';
+import { localCopy, nearbyPath, placeMap, places, placeWalkingDirections } from '@/lib/nearby';
 import { buildAlternates, ogLocale, type PublishedLocale } from '@/lib/seo';
 
 type Props = { params: Promise<{ locale: PublishedLocale; slug: string }> };
@@ -72,6 +72,7 @@ export default async function PlacePage({ params }: Props) {
     [labels.duration, copy.duration],
     [labels.hours, copy.hours],
     [labels.tickets, copy.price],
+    [labels.transport, copy.transport],
   ];
   const practicalAnswers = [localVisit?.entrance ?? copy.transport, copy.price, copy.duration];
   const questions = [...copy.faq, ...labels.faqQuestions.map((question, i) => [question, practicalAnswers[i]])];
@@ -136,7 +137,7 @@ export default async function PlacePage({ params }: Props) {
               {facts.map(([label, value]) => (
                 <tr key={label} className="border-b last:border-0" style={{ borderColor: 'var(--border-color)' }}>
                   <th scope="row" className="w-2/5 py-3 pr-3 align-top font-semibold sm:w-1/3">{label}</th>
-                  <td className="py-3 align-top">{value}</td>
+                  <td lang={label === labels.address ? "bg" : undefined} className="py-3 align-top">{value}</td>
                 </tr>
               ))}
             </tbody>
@@ -181,7 +182,10 @@ export default async function PlacePage({ params }: Props) {
         <Section title={labels.map}>
           <p lang="bg">{place.address}</p>
           {localVisit && <p className="mt-2">{localVisit.entrance}</p>}
-          <a href={map} className="mt-2 inline-block underline">{labels.openMap(copy.name)}</a>
+          <div className="mt-2 flex flex-wrap gap-x-5 gap-y-2">
+            <a href={map} className="underline">{labels.openMap(copy.name)}</a>
+            <a href={placeWalkingDirections(place)} className="underline">{labels.walkingDirections}</a>
+          </div>
         </Section>
         <Section title={labels.faq}>
           {questions.map(([question, answer]) => (
