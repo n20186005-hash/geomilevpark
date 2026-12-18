@@ -2,9 +2,9 @@ import { useTranslations, useMessages } from 'next-intl';
 
 export default function EventsSection() {
   const t = useTranslations('events');
-  const messages = useMessages() as any;
-  const events = messages?.events || {};
-  const items = (events?.items || []) as Array<{ title: string; text: string }>;
+  const { events } = useMessages() as {
+    events: { items: Array<{ title: string; text: string; source: string }> };
+  };
 
   return (
     <section id="events" className="section-padding scroll-mt-24" style={{ background: 'var(--bg-secondary)' }}>
@@ -15,20 +15,18 @@ export default function EventsSection() {
         >
           {t('title')}
         </h2>
-        {events?.subtitle && (
-          <p
-            className="text-center text-lg mb-10"
-            style={{ color: 'var(--text-secondary)' }}
-          >
-            {events.subtitle}
-          </p>
-        )}
+        <p
+          className="text-center text-lg mb-10"
+          style={{ color: 'var(--text-secondary)' }}
+        >
+          {t('subtitle')}
+        </p>
         <div className="w-12 h-0.5 mb-12 mx-auto" style={{ background: 'var(--accent)' }} />
 
         <div className="grid gap-6 md:grid-cols-2">
-          {items.map((item, index) => (
+          {events.items.map((item, index) => (
             <div
-              key={index}
+              key={item.source}
               className="p-6 rounded-2xl border"
               style={{ background: 'var(--bg-tertiary)', borderColor: 'var(--border-color)' }}
             >
@@ -52,6 +50,13 @@ export default function EventsSection() {
               >
                 {item.text}
               </p>
+              <a
+                href={item.source}
+                className="inline-block mt-3 text-sm underline underline-offset-4"
+                style={{ color: 'var(--text-primary)' }}
+              >
+                {t('sourceLabel', { event: item.title })}
+              </a>
             </div>
           ))}
         </div>
